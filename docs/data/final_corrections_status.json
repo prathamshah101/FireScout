@@ -1,0 +1,23 @@
+{
+  "supplied_assets_copied": [],
+  "missing_supplied_assets": [
+    "slide01_fire_grid.svg",
+    "slide02_observation_maps.svg",
+    "slide04_dataset_xy.svg",
+    "slide05_budget_example.svg",
+    "slide09_cnn_overview.svg",
+    "slide10_utility_example.svg",
+    "slide11_average_precision.svg",
+    "slide15_visibility_reliability.svg"
+  ],
+  "slides": 17,
+  "protected_slides_unchanged": [
+    6,
+    8,
+    12,
+    13,
+    14,
+    17
+  ],
+  "no_inference": true
+}
