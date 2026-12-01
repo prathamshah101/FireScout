@@ -1,6 +1,5 @@
 {
-  "supplied_assets_copied": [],
-  "missing_supplied_assets": [
+  "supplied_assets_copied": [
     "slide01_fire_grid.svg",
     "slide02_observation_maps.svg",
     "slide04_dataset_xy.svg",
@@ -10,14 +9,19 @@
     "slide11_average_precision.svg",
     "slide15_visibility_reliability.svg"
   ],
+  "missing_supplied_assets": [],
+  "sha256": {
+    "slide01_fire_grid.svg": "e9e36b633ea0c8329b5e7b031700eaaf99317060ce5fcfd5823f24a0d99e54d3",
+    "slide02_observation_maps.svg": "148db22bc46c39cef165527f4cd9c4ec0357867f3ff16289afc3e11c71ff0c12",
+    "slide04_dataset_xy.svg": "89ca8578b92d04089d3e691c7b3acb1ce033cdb2c9223558dd47e4597c65036d",
+    "slide05_budget_example.svg": "370ea00e5573fe8e2498bac0df9516709819780b3f9fd22f806b9ac5b9e1ecc8",
+    "slide09_cnn_overview.svg": "768c567b8b14373872307f4cbe2c63fa1fd63b7d47084f8d8ea4457917610970",
+    "slide10_utility_example.svg": "f3a80bd723de25c098e6903d3b24688b8067c46ce39f08d146b8e224f64a7ff3",
+    "slide11_average_precision.svg": "cee434f13e3a9e87d6b87d7fae21dbd40db4bebb5f8bc138fe6076f7a2582e11",
+    "slide15_visibility_reliability.svg": "1039b1872bdfa5d67dde0209757be342fcf14a8ff6c201028e9b8825d2d5bfc9"
+  },
   "slides": 17,
-  "protected_slides_unchanged": [
-    6,
-    8,
-    12,
-    13,
-    14,
-    17
-  ],
+  "other_slide_text_unchanged": true,
+  "visibility_counts_match_saved_csv": true,
   "no_inference": true
 }

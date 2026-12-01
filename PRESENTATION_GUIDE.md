@@ -18,7 +18,7 @@ Open https://prathamshah101.github.io/FireScout/presentation.html . Use arrows, 
 | 12 Aggregate | 1:00 | Emphasize +3.822 pp vs initial and +2.204 pp vs random. Intervals against uncertainty and linear cross zero; complexity has no established win. |
 | 13 Subgroups | 0:50 | Enlarge visibility then size graphs. Intermediate competitor wins matter. Greater opportunity is an association; size is not age. |
 | 14 Hidden fire | 0:45 | CNN recovers 58.54% versus random 14.68%. All regions contain recorded fire, so this does not prove unrestricted ignition discovery. |
-| 15 Reliability | 0:50 | The stacked chart keeps failures visible: 34.1% worsen. Explain pooling ranks rather than simply averaging changes. |
+| 15 Reliability | 0:50 | Compare overall reliability with measured visibility groups: 70% improve at low nonzero visibility; 48.9% worsen near complete visibility; 17.3% unchanged at exactly 100%. Describe associations, not causes; non-fire recovery still affects forecasts. |
 | 16 Demo | 1:00 | Open Demo Lab. A: show fixed configuration, updated forecast and table. D: show errors and negative gain despite all hidden fire recovered. Return to the preserved slide. Use B/C/E only during Q&A. |
 | 17 Conclusion | 0:50 | “Intelligent acquisition helps; neural complexity is not automatically justified.” Name the frozen forecaster limitation and strongest next experiments. Invite questions. |
 
