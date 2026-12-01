@@ -1,0 +1,102 @@
+{
+  "maps": 357,
+  "scenarios": 1071,
+  "examples": 43947,
+  "parameters": 4673,
+  "seconds": 2.4870480000099633,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.24929258183521383,
+      "mean_selected_true_utility": 0.03099146040525132,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.1345379198998368,
+      "fraction_selected_positive": 0.6076388888888888
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2477477267384529,
+      "mean_selected_true_utility": 0.03233655295237744,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.13319282735271068,
+      "fraction_selected_positive": 0.6423611111111112
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.24577431906672084,
+      "mean_selected_true_utility": 0.033188603706851914,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.1323407765982362,
+      "fraction_selected_positive": 0.6284722222222222
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.24496706838116927,
+      "mean_selected_true_utility": 0.03600176847733868,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.12952761182774944,
+      "fraction_selected_positive": 0.6388888888888888
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.24455302164835088,
+      "mean_selected_true_utility": 0.03422957123418908,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.13129980907089905,
+      "fraction_selected_positive": 0.65625
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.24319982178070965,
+      "mean_selected_true_utility": 0.04591788389855841,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.11961149640652972,
+      "fraction_selected_positive": 0.6701388888888888
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.24279467892997406,
+      "mean_selected_true_utility": 0.04204834516632319,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.12348103513876493,
+      "fraction_selected_positive": 0.65625
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.24242033853250392,
+      "mean_selected_true_utility": 0.04330343831518096,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.12222594198990716,
+      "fraction_selected_positive": 0.6631944444444444
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.24113061103750677,
+      "mean_selected_true_utility": 0.04395370420631176,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.12157567609877636,
+      "fraction_selected_positive": 0.6666666666666666
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.23976891619317672,
+      "mean_selected_true_utility": 0.042481668290242344,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.12304771201484578,
+      "fraction_selected_positive": 0.6493055555555556
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.23792895367916891,
+      "mean_selected_true_utility": 0.04095855028006352,
+      "oracle_mean": 0.16552938030508813,
+      "mean_regret": 0.12457083002502461,
+      "fraction_selected_positive": 0.6631944444444444
+    }
+  ],
+  "best_validation_selected_utility": 0.04591788389855841,
+  "scenario_count": 3,
+  "seed": 5122,
+  "loss": "Huber utility regression plus.2pairwise within-scenario ranking, weighted by true utility differences",
+  "architecture": "39pooled nonleaking features ->64ReLU ->32ReLU ->1signed utility"
+}

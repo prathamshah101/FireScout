@@ -1,0 +1,124 @@
+{
+  "parameters": 78465,
+  "seconds": 1221.8213670999976,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.26392376903030607,
+      "validation_selected_ap_delta": 0.0004216722445562482,
+      "validation_selected_loss_delta": 0.01072316337376833,
+      "validation_selected_hybrid": 0.10089023411273956,
+      "elapsed_seconds": 84.41030289998162
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2630051603184806,
+      "validation_selected_ap_delta": 0.005559992510825396,
+      "validation_selected_loss_delta": 0.011034299619495869,
+      "validation_selected_hybrid": 0.24096593260765076,
+      "elapsed_seconds": 172.36797599997954
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.26279372702042264,
+      "validation_selected_ap_delta": 0.0016853376291692257,
+      "validation_selected_loss_delta": 0.0122898044064641,
+      "validation_selected_hybrid": 0.14773264527320862,
+      "elapsed_seconds": 260.41048369999044
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2625450878441334,
+      "validation_selected_ap_delta": 0.005687395576387644,
+      "validation_selected_loss_delta": 0.018066946417093277,
+      "validation_selected_hybrid": 0.30305802822113037,
+      "elapsed_seconds": 346.8589296999853
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2619310938119888,
+      "validation_selected_ap_delta": 0.002531962236389518,
+      "validation_selected_loss_delta": 0.01870405487716198,
+      "validation_selected_hybrid": 0.2239566594362259,
+      "elapsed_seconds": 433.24968629999785
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.2614757620361116,
+      "validation_selected_ap_delta": 0.005363923031836748,
+      "validation_selected_loss_delta": 0.01956280879676342,
+      "validation_selected_hybrid": 0.3070026636123657,
+      "elapsed_seconds": 520.9652132999909
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.26076942820681465,
+      "validation_selected_ap_delta": 0.006543498486280441,
+      "validation_selected_loss_delta": 0.023032808676362038,
+      "validation_selected_hybrid": 0.36744365096092224,
+      "elapsed_seconds": 611.4485074999975
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2605244824886322,
+      "validation_selected_ap_delta": 0.005073067732155323,
+      "validation_selected_loss_delta": 0.02496262639760971,
+      "validation_selected_hybrid": 0.3441990315914154,
+      "elapsed_seconds": 698.6059077999962
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.25993502380450567,
+      "validation_selected_ap_delta": 0.008387564681470394,
+      "validation_selected_loss_delta": 0.023232582956552505,
+      "validation_selected_hybrid": 0.4184749722480774,
+      "elapsed_seconds": 785.052320799994
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.25957053233848676,
+      "validation_selected_ap_delta": 0.004796527326107025,
+      "validation_selected_loss_delta": 0.018443025648593903,
+      "validation_selected_hybrid": 0.2823530435562134,
+      "elapsed_seconds": 873.4874822999991
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.2589503720237149,
+      "validation_selected_ap_delta": 0.006390871945768595,
+      "validation_selected_loss_delta": 0.021416667848825455,
+      "validation_selected_hybrid": 0.34986329078674316,
+      "elapsed_seconds": 958.8860704999825
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.25845707520511413,
+      "validation_selected_ap_delta": 0.006020089145749807,
+      "validation_selected_loss_delta": 0.017498048022389412,
+      "validation_selected_hybrid": 0.3071841895580292,
+      "elapsed_seconds": 1045.278103299992
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.2579774216943317,
+      "validation_selected_ap_delta": 0.0061937798745930195,
+      "validation_selected_loss_delta": 0.017587101086974144,
+      "validation_selected_hybrid": 0.3126157224178314,
+      "elapsed_seconds": 1132.5803163999808
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.2575732436908616,
+      "validation_selected_ap_delta": 0.004153155721724033,
+      "validation_selected_loss_delta": 0.018815837800502777,
+      "validation_selected_hybrid": 0.26824191212654114,
+      "elapsed_seconds": 1221.7782828999916
+    }
+  ],
+  "original_maps": 3000,
+  "states": 9000,
+  "candidates": 370359,
+  "best_validation_selected_ap_delta": 0.008387564681470394,
+  "objective": "0.7standardized AP gain +0.3balanced-loss gain; undefined AP falls back to balanced loss; Huber plus0.3AP-oriented within-state pairwise ranking",
+  "architecture": "Shared21channel CNN with37pixel local receptive field and global pooled context;8x8utility outputs"
+}

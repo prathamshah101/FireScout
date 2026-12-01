@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "checks": {
+    "split_roles_and_fresh_test": true,
+    "pilot_files_preserved": 2398,
+    "pilot_hashes_verified": 66,
+    "visibility_boundary_cases": [
+      {
+        "missing": 0,
+        "pattern": "cloud",
+        "cost": 0
+      },
+      {
+        "missing": 0,
+        "pattern": "multiple",
+        "cost": 0
+      },
+      {
+        "missing": 0,
+        "pattern": "regional",
+        "cost": 0
+      },
+      {
+        "missing": 0.5,
+        "pattern": "cloud",
+        "cost": 199
+      },
+      {
+        "missing": 0.5,
+        "pattern": "multiple",
+        "cost": 199
+      },
+      {
+        "missing": 0.5,
+        "pattern": "regional",
+        "cost": 198
+      },
+      {
+        "missing": 1,
+        "pattern": "cloud",
+        "cost": 401
+      },
+      {
+        "missing": 1,
+        "pattern": "multiple",
+        "cost": 401
+      },
+      {
+        "missing": 1,
+        "pattern": "regional",
+        "cost": 401
+      }
+    ],
+    "observable_input_contract": true,
+    "complete_fresh_test_and_matched_costs": 599,
+    "selection_precedes_test": true,
+    "teacher_checkpoint_unchanged": true
+  }
+}

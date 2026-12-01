@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "initial_forecast": true,
+  "three_strategy_comparison": true,
+  "equal_cost": true,
+  "bundles": [
+    {
+      "bundle": "Final spatial model",
+      "cost": 199,
+      "strategies": [
+        "Random",
+        "Uncertainty",
+        "Learned utility"
+      ]
+    },
+    {
+      "bundle": "Preserved pilot",
+      "cost": 199,
+      "strategies": [
+        "Random",
+        "Uncertainty",
+        "Learned utility"
+      ]
+    }
+  ]
+}

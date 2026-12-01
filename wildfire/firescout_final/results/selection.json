@@ -1,0 +1,26 @@
+{
+  "primary_budget": 0.2,
+  "strongest_heuristic": "proximity",
+  "combined_weight": 0.5,
+  "validation_advantage": 0.00027219386290733283,
+  "primary_comparison": "Shared final forecaster; spatial acquisition vs validation-selected strongest conventional strategy; paired original-map global-AP bootstrap",
+  "selected_before_final_test": true,
+  "candidates": [
+    {
+      "validation_advantage": -0.0003023350775358258,
+      "budget": 0.05,
+      "strongest": "proximity"
+    },
+    {
+      "validation_advantage": 9.701590239885594e-05,
+      "budget": 0.1,
+      "strongest": "proximity"
+    },
+    {
+      "validation_advantage": 0.00027219386290733283,
+      "budget": 0.2,
+      "strongest": "proximity"
+    }
+  ],
+  "planning": "static region rankings; exact recovered-pixel budgets; no test tuning"
+}

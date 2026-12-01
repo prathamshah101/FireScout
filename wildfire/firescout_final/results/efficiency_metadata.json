@@ -1,0 +1,10 @@
+{
+  "total_seconds": 20.102917899988825,
+  "model_load_seconds": 0.09118669998133555,
+  "sampled_peak_process_rss_mib": 282.61328125,
+  "timing": "Actual complete warm data->initial forecast->selection->simulated reveal->updated forecast. Additional acquisition computes its own needed features, not a shared feature cache. Random method order; first repetition discarded; two measured repetitions across24validation maps.",
+  "no_real_sensing_latency": true,
+  "parameter_and_checkpoint_scope": "Additional acquisition only; forecaster common to all",
+  "teacher_label_generation_seconds": 3640.446993200021,
+  "model_startup_excluded_from_warm_samples": true
+}

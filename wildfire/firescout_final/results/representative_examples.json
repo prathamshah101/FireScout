@@ -1,0 +1,37 @@
+[
+  {
+    "index": 363,
+    "scenario": 2,
+    "label": "Success",
+    "learned_minus_primary_macro_ap": 0.34604708928777683,
+    "figure": "results\\figures\\test_1_363.png"
+  },
+  {
+    "index": 915,
+    "scenario": 2,
+    "label": "Failure",
+    "learned_minus_primary_macro_ap": -0.43798071475851086,
+    "figure": "results\\figures\\test_2_915.png"
+  },
+  {
+    "index": 852,
+    "scenario": 1,
+    "label": "Median",
+    "learned_minus_primary_macro_ap": 0.0,
+    "figure": "results\\figures\\test_3_852.png"
+  },
+  {
+    "index": 362,
+    "scenario": 2,
+    "label": "Additional example",
+    "learned_minus_primary_macro_ap": -0.014429599244177416,
+    "figure": "results\\figures\\test_4_362.png"
+  },
+  {
+    "index": 778,
+    "scenario": 0,
+    "label": "Additional example",
+    "learned_minus_primary_macro_ap": -0.001949317738791423,
+    "figure": "results\\figures\\test_5_778.png"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8503",
+  "tool": "Native CUA browser with Streamlit AppTest backend checks",
+  "final_model_initial_forecast_ap": 0.299,
+  "displayed_precision": "Dashboard initial AP rounded to0.299; rounded here from browser display only, not a replacement for experiment metrics",
+  "example": 452,
+  "visibility": {
+    "pattern": "cloud",
+    "missing_fraction": 0.5,
+    "seed": 5122
+  },
+  "budget_fraction": 0.1,
+  "recovered_pixels_each": 199,
+  "strategies": [
+    "Random",
+    "Uncertainty",
+    "Learned utility"
+  ],
+  "research_display": {
+    "original_test_maps": 599,
+    "primary_advantage_ap": 0.004593674063933628,
+    "selected_baseline": "proximity",
+    "budget": 0.2
+  },
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "viewport_reset": true,
+  "screenshots": [
+    "final_comparison.jpg",
+    "final_research.jpg",
+    "final_mobile.jpg"
+  ],
+  "server_file_watching": false,
+  "known_ui_limitations": [
+    "Mobile tabs use horizontal scrolling; wide metric tables scroll horizontally.",
+    "UI timings use cached context and current machine load; formal benchmark is separate."
+  ],
+  "verified_unix": 1796021035.4071212
+}

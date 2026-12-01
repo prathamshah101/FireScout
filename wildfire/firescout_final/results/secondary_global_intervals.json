@@ -1,0 +1,35 @@
+{
+  "policy": "Exploratory secondary comparisons, generated after the frozen primary test; no multiplicity correction. Same original-map resampling across methods; all visibility variants and negative-only maps retained.",
+  "replicates": 500,
+  "original_maps": 599,
+  "comparisons": {
+    "uncertainty": {
+      "spatial_minus_comparator_ap": 0.0019160734427928205,
+      "paired_map_bootstrap_95ci": [
+        -0.0010423946167214245,
+        0.004957883120755034
+      ]
+    },
+    "risk": {
+      "spatial_minus_comparator_ap": 0.0016551965166714533,
+      "paired_map_bootstrap_95ci": [
+        -0.0011861437227983329,
+        0.004584529931382409
+      ]
+    },
+    "linear": {
+      "spatial_minus_comparator_ap": -0.001596887871653463,
+      "paired_map_bootstrap_95ci": [
+        -0.004509062827539857,
+        0.0015730050655861695
+      ]
+    },
+    "pooled": {
+      "spatial_minus_comparator_ap": -0.0006838254406233424,
+      "paired_map_bootstrap_95ci": [
+        -0.0038061256943879114,
+        0.002274913423310807
+      ]
+    }
+  }
+}

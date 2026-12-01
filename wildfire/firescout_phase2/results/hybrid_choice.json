@@ -1,0 +1,13 @@
+{
+  "name": "hybrid_rank",
+  "objective": "ranking",
+  "criterion": "Largest validation global-AP area under0/5/10/20/30%budget curve, divided by0.3; fixed64original maps.",
+  "scores": {
+    "linear": 0.28428732984983746,
+    "spatial": 0.28588480856918635,
+    "mlp": 0.28355423724468487,
+    "spatial_rank": 0.2818076295710618,
+    "hybrid_reg": 0.28428732984983746,
+    "hybrid_rank": 0.285665945823658
+  }
+}

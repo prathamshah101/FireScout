@@ -1,0 +1,63 @@
+{
+  "name": "hybrid_reg",
+  "original_maps": 3000,
+  "states": 9000,
+  "fraction": "100",
+  "seed": 20261130,
+  "objective": "regression",
+  "correction_regularization": 0.01,
+  "initialization": "Zero final correction; frozen Ridge starts exactly at linear baseline",
+  "seconds": 402.04047270002775,
+  "parameters": 79745,
+  "best_epoch": 0,
+  "best_validation_selected_ap_delta": 0.005348924865254586,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "elapsed_seconds": 0,
+      "validation_selected_ap_delta": 0.005348924865254586,
+      "validation_mse": 0.5074031119710389,
+      "prediction_within_state_std": 0.060776146586673956
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.10384204947989847,
+      "train_huber": 0.1038089951424756,
+      "elapsed_seconds": 128.62083160004113,
+      "validation_selected_ap_delta": 0.0039060788061184384,
+      "validation_mse": 0.5145671077006126,
+      "prediction_within_state_std": 0.027518341679048413
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.10359468934902301,
+      "train_huber": 0.10355709112466624,
+      "elapsed_seconds": 228.3874383000075,
+      "validation_selected_ap_delta": 0.003788057925415202,
+      "validation_mse": 0.5120722631341451,
+      "prediction_within_state_std": 0.034723780933612336
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10345256127872401,
+      "train_huber": 0.10341217119070804,
+      "elapsed_seconds": 316.98181239998667,
+      "validation_selected_ap_delta": 0.0036384190274112377,
+      "validation_mse": 0.5094006393805305,
+      "prediction_within_state_std": 0.03483258386181357
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1033579310093903,
+      "train_huber": 0.10331566950471865,
+      "elapsed_seconds": 401.98797399998875,
+      "validation_selected_ap_delta": 0.005299929555198276,
+      "validation_mse": 0.5095771859738264,
+      "prediction_within_state_std": 0.03477164912930069
+    }
+  ],
+  "max_epochs": 10,
+  "epoch_cap_seconds": 780,
+  "stopping": "validation top-candidate AP, patience4; epoch0 fallback retained; no test selection"
+}

@@ -1,0 +1,9 @@
+# Five-minute FireScout presentation
+
+1. Open http://127.0.0.1:8503. Select **Final spatial model**, default historical patch 0452, **Cloud-like**, 50% hidden coverage, seed 5122, and recover 10% of initially missing observations. Explain: these are genuine historical grid data; observation recovery is simulated, and the example is development material.
+2. Click **Generate initial forecast**. Compare original current fire, partially observed fire and initial next-day risk. Grey means missing, not known non-fire. Open environmental context; show vegetation and wind. Wind glyphs use grid convention, not invented geographical bearings.
+3. Keep Random, Uncertainty and Learned utility selected. Click **Simulate equal-budget collection**. Point out identical recovered-pixel counts. Compare priority maps, recovered observations and updated forecasts. Teal outlines identify acquired information. Show next-day truth and the error map. A single example can favor any method; do not imply it is aggregate evidence.
+4. Change missingness or the observation budget. Regenerate if visibility conditions changed, then collect again. Explain that more observations can sometimes worsen a forecast: the neural model is imperfect, and the method does not promise monotonic improvement.
+5. Open **Research results → Final held-out experiment**. Present all-budget global AP, the frozen primary comparison and its confidence interval, then computation costs. Contrast spatial acquisition with the linear control as well as uncertainty. State that the two-percentage-point target was not met; a significant primary global AP result does not mean universal per-map improvement.
+
+Fallback: select **Preserved pilot** if presenting the earlier system, or open the static figures in `results/figures` if browser rendering fails. Do not restart training for the presentation. Use `REPORT.md` for exact final numbers and qualifications.

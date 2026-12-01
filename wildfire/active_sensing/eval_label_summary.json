@@ -1,0 +1,23 @@
+{
+  "original_maps": 96,
+  "scenarios": 288,
+  "candidate_examples": 11809,
+  "positive_gain_maps": 96,
+  "fraction_negative": 0.3703107799136252,
+  "fraction_near_zero": 0.004996189347108138,
+  "fraction_positive": 0.6246930307392666,
+  "utility_quantiles": [
+    -0.3866611123085022,
+    -0.057465944290161136,
+    -0.008599042892456055,
+    -0.000813603401184082,
+    0.00041961669921875,
+    0.0032167434692382812,
+    0.009748458862304691,
+    0.2651902198791504,
+    2.155932903289795
+  ],
+  "invocation_seconds": 93.40196769998875,
+  "planned_maps": 96,
+  "note": "Correlated candidate/scenario augmentations; not independent fires. Raw negative utilities retained. Map IDs not in forecaster fitting set."
+}

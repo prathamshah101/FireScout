@@ -1,0 +1,121 @@
+{
+  "primary_budget": 0.2,
+  "strongest": "proximity",
+  "primary_global_pixel_ap": {
+    "pixel_ap_difference": 0.004593674063933628,
+    "paired_map_bootstrap_95ci": [
+      0.0014851149658318367,
+      0.007993129016856183
+    ],
+    "original_maps": 599,
+    "replicates": 500,
+    "negative_only_maps_included": true
+  },
+  "comparisons": {
+    "proximity": {
+      "mean_map_ap_difference": -0.0005689131411343415,
+      "paired_map_bootstrap_95ci": [
+        -0.0035841010274643413,
+        0.00223643600494789
+      ],
+      "original_maps": 512,
+      "bootstrap_replicates": 2000
+    },
+    "random0": {
+      "mean_map_ap_difference": 0.011890177283971246,
+      "paired_map_bootstrap_95ci": [
+        0.006798115452319899,
+        0.016858428295258045
+      ],
+      "original_maps": 512,
+      "bootstrap_replicates": 2000
+    },
+    "random1": {
+      "mean_map_ap_difference": 0.01184396784813861,
+      "paired_map_bootstrap_95ci": [
+        0.007166278974998963,
+        0.016563317574758738
+      ],
+      "original_maps": 512,
+      "bootstrap_replicates": 2000
+    },
+    "random2": {
+      "mean_map_ap_difference": 0.011859267265540686,
+      "paired_map_bootstrap_95ci": [
+        0.007057758066512385,
+        0.01672916825565718
+      ],
+      "original_maps": 512,
+      "bootstrap_replicates": 2000
+    },
+    "oracle_ap": {
+      "mean_map_ap_difference": -0.044233992692721706,
+      "paired_map_bootstrap_95ci": [
+        -0.04839921803287386,
+        -0.03993823862451973
+      ],
+      "original_maps": 512,
+      "bootstrap_replicates": 2000
+    },
+    "linear": {
+      "mean_map_ap_difference": -0.003413775861599087,
+      "paired_map_bootstrap_95ci": [
+        -0.00602334142215836,
+        -0.0007366794909723244
+      ],
+      "original_maps": 512,
+      "bootstrap_replicates": 2000
+    }
+  },
+  "strata": {
+    "small_fire": {
+      "scenarios": 996,
+      "mean_map_ap_advantage": -0.002631467511546859
+    },
+    "substantial_growth": {
+      "scenarios": 768,
+      "mean_map_ap_advantage": 0.0029765077015273273
+    },
+    "visible_fire": {
+      "scenarios": 1038,
+      "mean_map_ap_advantage": 0.0012611347527327465
+    },
+    "multiple": {
+      "scenarios": 512,
+      "mean_map_ap_advantage": -0.0009860095068388488
+    },
+    "missing_0.25": {
+      "scenarios": 512,
+      "mean_map_ap_advantage": -0.002951793108732173
+    },
+    "regional": {
+      "scenarios": 512,
+      "mean_map_ap_advantage": 0.0008663871228769813
+    },
+    "missing_0.5": {
+      "scenarios": 512,
+      "mean_map_ap_advantage": 0.0011255478716280264
+    },
+    "no_visible_fire": {
+      "scenarios": 498,
+      "mean_map_ap_advantage": -0.004383350317507911
+    },
+    "cloud": {
+      "scenarios": 512,
+      "mean_map_ap_advantage": -0.0015871170394411568
+    },
+    "missing_0.75": {
+      "scenarios": 512,
+      "mean_map_ap_advantage": 0.00011950581370112189
+    },
+    "large_fire": {
+      "scenarios": 540,
+      "mean_map_ap_advantage": 0.0032353538087376366
+    },
+    "limited_growth": {
+      "scenarios": 768,
+      "mean_map_ap_advantage": -0.004114333983796009
+    }
+  },
+  "limitations": "Clusters are original dataset maps, not verified independent incidents. All observation variants of each map remain together. AP-undefined negative-only maps excluded from macro-AP CI, retained in global pixel metrics."
+}

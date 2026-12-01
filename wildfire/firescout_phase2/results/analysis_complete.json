@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "primary": {
+    "model": "hybrid_rank",
+    "comparator": "linear",
+    "role": "primary",
+    "ap_difference": -0.002432825931143523,
+    "relative_ap_difference": -0.009247773272553788,
+    "paired_map_bootstrap_95ci": [
+      -0.009502898585657586,
+      0.0035410800016904753
+    ],
+    "original_maps": 199,
+    "replicates": 500
+  },
+  "fresh_test_maps": 199
+}

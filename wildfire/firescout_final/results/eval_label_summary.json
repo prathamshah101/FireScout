@@ -1,0 +1,21 @@
+{
+  "original_maps": 200,
+  "states": 600,
+  "candidate_examples": 24690,
+  "ap_defined_candidates": 22346,
+  "positive_gain_maps": 200,
+  "negative_fraction": 0.46176589712434185,
+  "near_zero_fraction": 0.011786148238153098,
+  "positive_fraction": 0.526447954637505,
+  "loss_std": 0.03828418254852295,
+  "ap_std": 0.018298732116818428,
+  "zero_recoverable_states": 0,
+  "invocation_seconds": 194.45221149999998,
+  "input_channels": 21,
+  "feature_shape": [
+    21,
+    64,
+    64
+  ],
+  "supervision": "Independent region reveals; true hidden/current and next-day labels used for supervision only, never in the input cube. AP undefined maps retained with balanced-loss targets."
+}

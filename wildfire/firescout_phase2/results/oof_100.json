@@ -1,0 +1,8 @@
+{
+  "original_maps": 3000,
+  "states": 9000,
+  "folds": 3,
+  "group": "original map; all3visibility states kept together",
+  "training_only_target_units": true,
+  "oof_vs_full_score_rmse": 0.009744459763169289
+}

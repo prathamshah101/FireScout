@@ -1,0 +1,817 @@
+{
+  "train": {
+    "declared_samples": 14979,
+    "physically_complete_samples": 1873,
+    "eligible_samples": 1871,
+    "physical": {
+      "elevation": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "th": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "vs": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "tmmn": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "tmmx": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "sph": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "pr": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "pdsi": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "NDVI": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "population": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "erc": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "PrevFireMask": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      },
+      "FireMask": {
+        "declared_shape": [
+          14979,
+          64,
+          64
+        ],
+        "chunks": [
+          1873,
+          16,
+          16
+        ],
+        "physically_complete_rows": 1873
+      }
+    },
+    "coordinates": {
+      "time": {
+        "dtype": "int64",
+        "shape": [
+          14979
+        ],
+        "initialized_chunks": 0,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "time"
+          ]
+        }
+      },
+      "x": {
+        "dtype": "int64",
+        "shape": [
+          64
+        ],
+        "initialized_chunks": 0,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "x"
+          ]
+        }
+      },
+      "y": {
+        "dtype": "int64",
+        "shape": [
+          64
+        ],
+        "initialized_chunks": 0,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "y"
+          ]
+        }
+      }
+    },
+    "unknown_current_pixels": 104558,
+    "unknown_target_pixels": 231096,
+    "environment_missing": {
+      "elevation": 0,
+      "th": 0,
+      "vs": 0,
+      "tmmn": 0,
+      "tmmx": 0,
+      "sph": 0,
+      "pr": 0,
+      "pdsi": 0,
+      "NDVI": 0,
+      "population": 0,
+      "erc": 0,
+      "tmmn_zero_temperature_fill": 22059,
+      "tmmx_zero_temperature_fill": 22059
+    },
+    "maps_with_current_fire": 1873,
+    "maps_with_next_fire": 1610,
+    "maps_with_new_fire": 1561,
+    "current_fire_quantiles": [
+      1.0,
+      3.0,
+      10.0,
+      43.0,
+      103.0,
+      332.28,
+      595.0
+    ],
+    "growth_quantiles": [
+      0.0,
+      4.0,
+      13.0,
+      38.0,
+      83.79999999999995,
+      271.0,
+      433.0
+    ],
+    "exact_duplicate_full_maps": 14,
+    "repeated_fire_mask_pairs": 21
+  },
+  "eval": {
+    "declared_samples": 1877,
+    "physically_complete_samples": 1877,
+    "eligible_samples": 1870,
+    "physical": {
+      "elevation": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "th": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "vs": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "tmmn": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "tmmx": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "sph": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "pr": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "pdsi": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "NDVI": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "population": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "erc": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "PrevFireMask": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      },
+      "FireMask": {
+        "declared_shape": [
+          1877,
+          64,
+          64
+        ],
+        "chunks": [
+          470,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1877
+      }
+    },
+    "coordinates": {
+      "time": {
+        "dtype": "int64",
+        "shape": [
+          1877
+        ],
+        "initialized_chunks": 1,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "time"
+          ]
+        },
+        "first_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "x": {
+        "dtype": "int64",
+        "shape": [
+          64
+        ],
+        "initialized_chunks": 1,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "x"
+          ]
+        },
+        "first_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "y": {
+        "dtype": "int64",
+        "shape": [
+          64
+        ],
+        "initialized_chunks": 1,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "y"
+          ]
+        },
+        "first_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    "unknown_current_pixels": 107310,
+    "unknown_target_pixels": 187807,
+    "environment_missing": {
+      "elevation": 0,
+      "th": 0,
+      "vs": 0,
+      "tmmn": 0,
+      "tmmx": 0,
+      "sph": 0,
+      "pr": 0,
+      "pdsi": 0,
+      "NDVI": 0,
+      "population": 0,
+      "erc": 0,
+      "tmmn_zero_temperature_fill": 27634,
+      "tmmx_zero_temperature_fill": 27634
+    },
+    "maps_with_current_fire": 1877,
+    "maps_with_next_fire": 1673,
+    "maps_with_new_fire": 1629,
+    "current_fire_quantiles": [
+      1.0,
+      3.0,
+      9.0,
+      43.0,
+      131.4000000000001,
+      295.48,
+      633.0
+    ],
+    "growth_quantiles": [
+      0.0,
+      5.0,
+      15.0,
+      45.0,
+      119.0,
+      479.7600000000002,
+      777.0
+    ],
+    "exact_duplicate_full_maps": 0,
+    "repeated_fire_mask_pairs": 4
+  },
+  "test": {
+    "declared_samples": 1689,
+    "physically_complete_samples": 1689,
+    "eligible_samples": 1687,
+    "physical": {
+      "elevation": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "th": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "vs": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "tmmn": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "tmmx": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "sph": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "pr": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "pdsi": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "NDVI": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "population": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "erc": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "PrevFireMask": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      },
+      "FireMask": {
+        "declared_shape": [
+          1689,
+          64,
+          64
+        ],
+        "chunks": [
+          423,
+          16,
+          32
+        ],
+        "physically_complete_rows": 1689
+      }
+    },
+    "coordinates": {
+      "time": {
+        "dtype": "int64",
+        "shape": [
+          1689
+        ],
+        "initialized_chunks": 1,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "time"
+          ]
+        },
+        "first_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "x": {
+        "dtype": "int64",
+        "shape": [
+          64
+        ],
+        "initialized_chunks": 1,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "x"
+          ]
+        },
+        "first_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "y": {
+        "dtype": "int64",
+        "shape": [
+          64
+        ],
+        "initialized_chunks": 1,
+        "attrs": {
+          "_ARRAY_DIMENSIONS": [
+            "y"
+          ]
+        },
+        "first_values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    "unknown_current_pixels": 85395,
+    "unknown_target_pixels": 190445,
+    "environment_missing": {
+      "elevation": 0,
+      "th": 0,
+      "vs": 0,
+      "tmmn": 0,
+      "tmmx": 0,
+      "sph": 0,
+      "pr": 0,
+      "pdsi": 0,
+      "NDVI": 0,
+      "population": 0,
+      "erc": 0,
+      "tmmn_zero_temperature_fill": 12447,
+      "tmmx_zero_temperature_fill": 12447
+    },
+    "maps_with_current_fire": 1689,
+    "maps_with_next_fire": 1487,
+    "maps_with_new_fire": 1464,
+    "current_fire_quantiles": [
+      1.0,
+      3.0,
+      10.0,
+      48.0,
+      114.0,
+      297.3599999999997,
+      515.0
+    ],
+    "growth_quantiles": [
+      0.0,
+      5.0,
+      14.0,
+      42.0,
+      88.0,
+      322.59999999999945,
+      503.0
+    ],
+    "exact_duplicate_full_maps": 40,
+    "repeated_fire_mask_pairs": 41
+  },
+  "split_counts": {
+    "forecaster_train": 1500,
+    "acquisition_train": 357,
+    "forecast_validation": 768,
+    "acquisition_validation": 96,
+    "strategy_validation": 96,
+    "test": 600,
+    "previous_test_diagnostics": 256
+  },
+  "metadata_limit": "Training coordinate arrays may be physically absent. No incident/date/geolocation identity established; raw coordinate values without initialized chunks are never trusted.",
+  "seconds": 12.315722500003176
+}

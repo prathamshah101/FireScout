@@ -1,0 +1,6 @@
+{
+  "target": "Linear globalAP at20%recovery",
+  "target_ap": 0.2630715372709061,
+  "smallest_evaluated_hybrid_budget": 0.3,
+  "policy": "Discrete point-estimate curve comparison only; no interpolation, guaranteed monotonicity or statistical equivalence claim."
+}

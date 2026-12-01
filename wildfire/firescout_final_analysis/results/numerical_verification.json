@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "probability_tolerance": 1e-06,
+  "examples": [
+    {
+      "example": "A",
+      "identical_input_max_error": 0.0,
+      "zero_recovery_max_error": 0.0,
+      "full_recovery_max_error": 0.0,
+      "surveyed_pixels": 410,
+      "all_selections_match_measured_cache": true
+    },
+    {
+      "example": "B",
+      "identical_input_max_error": 0.0,
+      "zero_recovery_max_error": 0.0,
+      "full_recovery_max_error": 0.0,
+      "surveyed_pixels": 614,
+      "all_selections_match_measured_cache": true
+    },
+    {
+      "example": "C",
+      "identical_input_max_error": 0.0,
+      "zero_recovery_max_error": 0.0,
+      "full_recovery_max_error": 0.0,
+      "surveyed_pixels": 614,
+      "all_selections_match_measured_cache": true
+    },
+    {
+      "example": "D",
+      "identical_input_max_error": 0.0,
+      "zero_recovery_max_error": 0.0,
+      "full_recovery_max_error": 0.0,
+      "surveyed_pixels": 614,
+      "all_selections_match_measured_cache": true
+    },
+    {
+      "example": "E",
+      "identical_input_max_error": 0.0,
+      "zero_recovery_max_error": 0.0,
+      "full_recovery_max_error": 0.0,
+      "surveyed_pixels": 205,
+      "all_selections_match_measured_cache": true
+    }
+  ],
+  "max_demo_prediction_error": 2.682209014892578e-07,
+  "max_demo_ap_error": 4.409233085866937e-07,
+  "unknowns_preserved": true,
+  "identical_before_after_target_mask": true,
+  "feature_signature_excludes_hidden_fire_and_future_labels": true,
+  "strategies_do_not_change_mask": true,
+  "checkpoints_unchanged": true,
+  "original_code_backups": "backups/app.py and backups/engine.py",
+  "actual_fixes": [
+    "Random draw aligned with Phase2rng(seed).random(64)[candidate_ids]",
+    "Explicit strategy aliases; unknown strategies rejected"
+  ],
+  "not_bugs": [
+    "Same fixed seed produces same mask independently of example",
+    "Area missingness need not hide any current fire",
+    "Acquisition can genuinely worsen AP; full-information AP need not be monotonic"
+  ]
+}

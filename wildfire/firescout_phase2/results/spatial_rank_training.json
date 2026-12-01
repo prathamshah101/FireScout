@@ -1,0 +1,81 @@
+{
+  "name": "spatial_rank",
+  "original_maps": 3000,
+  "states": 9000,
+  "fraction": "100",
+  "seed": 20261130,
+  "objective": "ranking",
+  "correction_regularization": 0,
+  "initialization": "Same original CNN seed/from scratch",
+  "seconds": 645.8391437000246,
+  "parameters": 78465,
+  "best_epoch": 2,
+  "best_validation_selected_ap_delta": 0.0037745916476644346,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "elapsed_seconds": 0,
+      "validation_selected_ap_delta": -0.0004292680020100895,
+      "validation_mse": 0.5940256414564065,
+      "prediction_within_state_std": 0.06300052782210211
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.6908340604040358,
+      "train_huber": 0.11752461278024647,
+      "elapsed_seconds": 114.68504120002035,
+      "validation_selected_ap_delta": 0.0031007714068185203,
+      "validation_mse": 0.5203110719684669,
+      "prediction_within_state_std": 0.06709168272092939
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6899505960146586,
+      "train_huber": 0.1166632327872018,
+      "elapsed_seconds": 218.7253095000051,
+      "validation_selected_ap_delta": 0.0037745916476644346,
+      "validation_mse": 0.5975795237444922,
+      "prediction_within_state_std": 0.1446925528657933
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6873193674087524,
+      "train_huber": 0.11842233422895272,
+      "elapsed_seconds": 326.2877601000364,
+      "validation_selected_ap_delta": 0.0007105132435481093,
+      "validation_mse": 0.5259068508097492,
+      "prediction_within_state_std": 0.08165255444279561
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6865326174894969,
+      "train_huber": 0.12974406766974264,
+      "elapsed_seconds": 428.50495970004704,
+      "validation_selected_ap_delta": 0.003347286953840403,
+      "validation_mse": 0.5423520225314629,
+      "prediction_within_state_std": 0.10472044844490787
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6861208170255025,
+      "train_huber": 0.12029084546698464,
+      "elapsed_seconds": 542.6226731000352,
+      "validation_selected_ap_delta": 0.0033139836215306455,
+      "validation_mse": 0.5222117233253273,
+      "prediction_within_state_std": 0.11157347227446734
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6858024843533834,
+      "train_huber": 0.11662872343841527,
+      "elapsed_seconds": 645.7897773000295,
+      "validation_selected_ap_delta": 0.0030036487284802655,
+      "validation_mse": 0.5430750753702365,
+      "prediction_within_state_std": 0.09739159205928445
+    }
+  ],
+  "max_epochs": 10,
+  "epoch_cap_seconds": 780,
+  "stopping": "validation top-candidate AP, patience4; epoch0 fallback retained; no test selection"
+}

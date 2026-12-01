@@ -1,0 +1,158 @@
+{
+  "name": "forecaster",
+  "training_maps": 1500,
+  "validation_maps": 768,
+  "parameters": 49705,
+  "invocation_seconds": 750.6898919000232,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7189872975045062,
+      "validation_pixel_ap": 0.04988631298537296,
+      "elapsed_seconds": 25.520356200024253
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6278473810946688,
+      "validation_pixel_ap": 0.10439891412148927,
+      "elapsed_seconds": 53.638552000018535
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5883543301135936,
+      "validation_pixel_ap": 0.1019898447990593,
+      "elapsed_seconds": 79.44000160001451
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5674204718559346,
+      "validation_pixel_ap": 0.10495364124483605,
+      "elapsed_seconds": 105.93717690001358
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.557196873933711,
+      "validation_pixel_ap": 0.09930067850231619,
+      "elapsed_seconds": 132.9065504000173
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5484099705168541,
+      "validation_pixel_ap": 0.10907201088884946,
+      "elapsed_seconds": 162.3197945000138
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5401611017419937,
+      "validation_pixel_ap": 0.09134702242151801,
+      "elapsed_seconds": 192.193428700004
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.532830425399415,
+      "validation_pixel_ap": 0.12318071484306463,
+      "elapsed_seconds": 224.88088270000299
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5151794863508102,
+      "validation_pixel_ap": 0.13204719075873508,
+      "elapsed_seconds": 253.69973770002252
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5015400787617298,
+      "validation_pixel_ap": 0.13312678673251627,
+      "elapsed_seconds": 286.7153524000023
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5013465849643058,
+      "validation_pixel_ap": 0.13324999256288345,
+      "elapsed_seconds": 326.8098700000264
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.49145304078751423,
+      "validation_pixel_ap": 0.1368408340906506,
+      "elapsed_seconds": 364.74713860001066
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.48596475669678224,
+      "validation_pixel_ap": 0.13625730653534268,
+      "elapsed_seconds": 394.35651080001844
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.49555618839061005,
+      "validation_pixel_ap": 0.1391197908325862,
+      "elapsed_seconds": 430.7750458000228
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.48673860506808503,
+      "validation_pixel_ap": 0.13886084331685444,
+      "elapsed_seconds": 461.85664690000704
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.48682152527443906,
+      "validation_pixel_ap": 0.1468766667057473,
+      "elapsed_seconds": 498.25557600002503
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.4779767945725867,
+      "validation_pixel_ap": 0.14475181088130062,
+      "elapsed_seconds": 528.4108852000209
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.4666544439944815,
+      "validation_pixel_ap": 0.14034399841797277,
+      "elapsed_seconds": 560.2757990000246
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.466126559896672,
+      "validation_pixel_ap": 0.13992416503658714,
+      "elapsed_seconds": 592.6135937000217
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.4690238231040062,
+      "validation_pixel_ap": 0.14796960935223716,
+      "elapsed_seconds": 623.8757660000119
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.4638058860251244,
+      "validation_pixel_ap": 0.1455885824829719,
+      "elapsed_seconds": 656.5226849000028
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.4624529005365169,
+      "validation_pixel_ap": 0.14435619576909525,
+      "elapsed_seconds": 686.7650112000119
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.4543790836283501,
+      "validation_pixel_ap": 0.14525449176445673,
+      "elapsed_seconds": 720.0071783000021
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.4573206660595346,
+      "validation_pixel_ap": 0.14625654016308076,
+      "elapsed_seconds": 750.6737601000059
+    }
+  ],
+  "best_validation_ap": 0.14796960935223716,
+  "best_epoch": 20,
+  "architecture": "Two-level U-Net13->12->24->32 bottleneck; bilinear skip decoding24->12; GroupNorm/ReLU;1next-day logit",
+  "loss": "BCE positive weight10 +.3Dice; newly active positive BCE weight1.25; unknown targets ignored",
+  "partial_training": "dynamic cloud/multiple/regional,0/25/50/75/100% hidden; all11 environmental channels retained; explicit observation validity"
+}

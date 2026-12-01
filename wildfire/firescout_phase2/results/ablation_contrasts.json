@@ -1,0 +1,25 @@
+{
+  "contrasts": [
+    {
+      "modification": "Ranking-only spatial versus original combined-loss spatial",
+      "ap_difference": -0.0048930542262399235
+    },
+    {
+      "modification": "Regression neural correction versus linear",
+      "ap_difference": 0.0
+    },
+    {
+      "modification": "Hybrid ranking versus hybrid regression",
+      "ap_difference": -0.002432825931143523
+    },
+    {
+      "modification": "Feature-matched nonlinear MLP versus linear",
+      "ap_difference": 0.00030226870992522414
+    }
+  ],
+  "largest_observed_point_contrast": {
+    "modification": "Feature-matched nonlinear MLP versus linear",
+    "ap_difference": 0.00030226870992522414
+  },
+  "policy": "Post-evaluation interpretation; not model selection or a causal decomposition."
+}

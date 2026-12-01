@@ -1,0 +1,11 @@
+feature,linear,original_spatial,hybrid
+Visible-fire distance,Candidate mean and minimum EDT,Pixel EDT plus CNN pooling,Both representations
+Local visible-fire density,Explicit candidate mean,Pixel fire/validity; must learn pooling,Both representations
+Forecast probability,Candidate mean/max/std on recoverable pixels,Pixel probability; must learn statistics,Both representations
+Entropy,Candidate mean/std on recoverable pixels,Pixel entropy,Both representations
+Wind direction/speed,"Environmental mean/std, mean sin/cos, centroid alignment",Raw normalized fields + valid sin/cos; no explicit alignment,Both representations
+Vegetation/terrain,Candidate NDVI/elevation mean and std,Pixel NDVI/elevation,Both representations
+Missingness,Candidate validity and recoverability fractions; global missingness,Pixel masks and global CNN context,Both representations
+Nearby fire geometry,EDT + global fire centroid/wind alignment,Spatial convolutions with37pixel local receptive field and global mean,Both representations
+Candidate environmental statistics,22explicit means/stds,Must learn or approximate statistics,Both representations
+Coordinates,Candidate centers,Pixel coordinate channels,Both representations

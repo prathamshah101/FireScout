@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "preserved_files": 8458,
+  "untouched_test_maps": 199,
+  "exact_matched_costs": true,
+  "selection_precedes_test": true,
+  "zero_initialization_matches_linear": true,
+  "forecaster_sha256": "936a4be27d1a92b34aa3dbb13dd170c13457cdd47d5f825b7a3ed8904d7c72a4"
+}

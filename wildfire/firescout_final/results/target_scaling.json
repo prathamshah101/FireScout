@@ -1,0 +1,9 @@
+{
+  "loss_std": 0.035939253866672516,
+  "ap_std": 0.02367282100021839,
+  "hybrid_ap_weight": 0.7,
+  "hybrid_loss_weight": 0.3,
+  "ranking_weight": 0.3,
+  "no_positive_target": "balanced-loss utility retained",
+  "selection": "validation top-ranked candidate AP delta; hybrid validation score also reported; never test"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "file": "figures/test_1036_scenario2.png",
+    "map_index": 1036,
+    "scenario": 2,
+    "ap_change": -0.3401386176710305,
+    "kind": "cloud",
+    "hidden": 0.75,
+    "actual_cost_pixels": 154
+  },
+  {
+    "file": "figures/test_0574_scenario2.png",
+    "map_index": 574,
+    "scenario": 2,
+    "ap_change": 0.9767441860465116,
+    "kind": "cloud",
+    "hidden": 0.75,
+    "actual_cost_pixels": 154
+  },
+  {
+    "file": "figures/test_0311_scenario0.png",
+    "map_index": 311,
+    "scenario": 0,
+    "ap_change": 0.00038270402301515336,
+    "kind": "regional",
+    "hidden": 0.25,
+    "actual_cost_pixels": 51
+  },
+  {
+    "file": "figures/test_0360_scenario0.png",
+    "map_index": 360,
+    "scenario": 0,
+    "ap_change": 0.0030148702620168832,
+    "kind": "cloud",
+    "hidden": 0.25,
+    "actual_cost_pixels": 48
+  },
+  {
+    "file": "figures/test_0989_scenario2.png",
+    "map_index": 989,
+    "scenario": 2,
+    "ap_change": -0.00013093975194747266,
+    "kind": "multiple",
+    "hidden": 0.75,
+    "actual_cost_pixels": 154
+  }
+]

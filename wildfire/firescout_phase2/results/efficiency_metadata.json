@@ -1,0 +1,7 @@
+{
+  "process_peak_rss_mib": 341.5390625,
+  "warmup": "first repetition discarded;2measured \u00d712validationmaps; randomized method order",
+  "timing": "Raw input preprocessing + initial forecast + feature construction/acquisition + updated forecast measured directly; no real collection latency.",
+  "cpu_threads": 4,
+  "gpu_used": false
+}

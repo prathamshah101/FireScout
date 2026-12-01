@@ -1,0 +1,9 @@
+{
+  "scale": 0.5674853920936584,
+  "bias": -2.0981788635253906,
+  "threshold": 0.15000000000000002,
+  "fit_only": "forecaster validation",
+  "brier_before": 0.02336866408586502,
+  "brier_after": 0.012018370442092419,
+  "calibration_guaranteed": false
+}

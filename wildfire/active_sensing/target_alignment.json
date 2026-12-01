@@ -1,0 +1,6 @@
+{
+  "total_candidate_labels": 64454,
+  "ap_defined_candidates": 54581,
+  "balanced_utility_ap_delta_pearson": 0.6889647190556603,
+  "note": "Diagnostic alignment of training targets, not independent outcome evidence; AP-undefined candidates retained for balanced-utility training."
+}

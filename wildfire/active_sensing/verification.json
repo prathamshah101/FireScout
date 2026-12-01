@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "chunk_coverage_audited": true,
+  "official_splits": true,
+  "forecaster_acquisition_disjoint": true,
+  "three_state_observations": true,
+  "unknown_never_revealed": true,
+  "all_strategies_exact_equal_pixel_budgets": true,
+  "leakage_safe_feature_signature": [
+    "environment",
+    "partial",
+    "valid",
+    "prob",
+    "recoverable",
+    "wind_degrees"
+  ],
+  "parameters": 49705,
+  "acquisition_label_maps_not_fitted_by_forecaster": true,
+  "independent_counterfactual_utility_recalculation_matches": true,
+  "all_test_strategy_costs_verified_equal": true,
+  "histogram_ap_matches_sklearn_for_rounded_scores": true
+}

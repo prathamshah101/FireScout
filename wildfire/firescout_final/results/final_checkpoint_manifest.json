@@ -1,0 +1,18 @@
+{
+  "checkpoints/forecaster_best.pt": {
+    "bytes": 325926,
+    "sha256": "936a4be27d1a92b34aa3dbb13dd170c13457cdd47d5f825b7a3ed8904d7c72a4"
+  },
+  "checkpoints/pooled_best.pt": {
+    "bytes": 22192,
+    "sha256": "ac330cfd7032af267492229ffbc29281c312230a39773118ecc0986ef8c81336"
+  },
+  "checkpoints/spatial_best.pt": {
+    "bytes": 321818,
+    "sha256": "aa2820f662ac7c21094efb5c7a709d3babbaaa497ad8fa39b7331c54fc670f45"
+  },
+  "checkpoints/linear_utility.npz": {
+    "bytes": 1462,
+    "sha256": "1ce7508fddb1f1017107a4dd99043c3602454a9a7d12bcf9053d7cc917c7168b"
+  }
+}

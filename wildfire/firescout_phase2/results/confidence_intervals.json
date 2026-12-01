@@ -1,0 +1,207 @@
+{
+  "comparisons": [
+    {
+      "model": "hybrid_rank",
+      "comparator": "linear",
+      "role": "primary",
+      "ap_difference": -0.002432825931143523,
+      "relative_ap_difference": -0.009247773272553788,
+      "paired_map_bootstrap_95ci": [
+        -0.009502898585657586,
+        0.0035410800016904753
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "hybrid_rank",
+      "comparator": "uncertainty",
+      "role": "secondary",
+      "ap_difference": -0.003094897067436042,
+      "relative_ap_difference": -0.01173493619613922,
+      "paired_map_bootstrap_95ci": [
+        -0.011128104890474985,
+        0.003178875824107583
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "spatial_rank",
+      "comparator": "spatial",
+      "role": "ablation",
+      "ap_difference": -0.0048930542262399235,
+      "relative_ap_difference": -0.01850635511554858,
+      "paired_map_bootstrap_95ci": [
+        -0.009599535331743715,
+        -0.00020017967139005725
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "hybrid_rank",
+      "comparator": "hybrid_reg",
+      "role": "ablation",
+      "ap_difference": -0.002432825931143523,
+      "relative_ap_difference": -0.009247773272553788,
+      "paired_map_bootstrap_95ci": [
+        -0.009502898585657586,
+        0.0035410800016904753
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "mlp",
+      "comparator": "linear",
+      "role": "ablation",
+      "ap_difference": 0.00030226870992522414,
+      "relative_ap_difference": 0.001148998151076882,
+      "paired_map_bootstrap_95ci": [
+        -0.003824622539535971,
+        0.004676944298476281
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "hybrid_rank",
+      "comparator": "spatial",
+      "role": "secondary",
+      "ap_difference": -0.0037598801542967353,
+      "relative_ap_difference": -0.014220499939316867,
+      "paired_map_bootstrap_95ci": [
+        -0.009244682845233063,
+        0.0012370949627074099
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "hybrid_rank_seed2",
+      "comparator": "linear",
+      "role": "replication",
+      "ap_difference": 0.0004359602106214777,
+      "relative_ap_difference": 0.001657192621992147,
+      "paired_map_bootstrap_95ci": [
+        -0.004330261463110746,
+        0.005279955060092258
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    },
+    {
+      "model": "hybrid_rank",
+      "comparator": "hybrid_rank_seed2",
+      "role": "seed_variation",
+      "ap_difference": -0.0028687861417650007,
+      "relative_ap_difference": -0.010886924164144926,
+      "paired_map_bootstrap_95ci": [
+        -0.0068555618102639215,
+        0.0011120157050574593
+      ],
+      "original_maps": 199,
+      "replicates": 500
+    }
+  ],
+  "subgroups": [
+    {
+      "subgroup": "low_missingness",
+      "scenarios": 199,
+      "original_maps": 199,
+      "ap_defined_scenarios": 175,
+      "mean_defined_map_ap_difference": 5.9707332376732124e-05,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "high_missingness",
+      "scenarios": 199,
+      "original_maps": 199,
+      "ap_defined_scenarios": 175,
+      "mean_defined_map_ap_difference": -0.003227310872420817,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "small_fire",
+      "scenarios": 417,
+      "original_maps": 139,
+      "ap_defined_scenarios": 345,
+      "mean_defined_map_ap_difference": -0.002908308092709924,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "large_fire",
+      "scenarios": 180,
+      "original_maps": 60,
+      "ap_defined_scenarios": 180,
+      "mean_defined_map_ap_difference": -0.0032135612346637556,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "cloud",
+      "scenarios": 199,
+      "original_maps": 199,
+      "ap_defined_scenarios": 175,
+      "mean_defined_map_ap_difference": -0.003219272591396855,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "scattered_obstruction",
+      "scenarios": 199,
+      "original_maps": 199,
+      "ap_defined_scenarios": 175,
+      "mean_defined_map_ap_difference": -0.0024375995025587485,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "regional_obstruction",
+      "scenarios": 199,
+      "original_maps": 199,
+      "ap_defined_scenarios": 175,
+      "mean_defined_map_ap_difference": -0.003382026844469539,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "no_visible_fire",
+      "scenarios": 209,
+      "original_maps": 152,
+      "ap_defined_scenarios": 170,
+      "mean_defined_map_ap_difference": -0.00479458520120536,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "multiple_fire_components",
+      "scenarios": 345,
+      "original_maps": 115,
+      "ap_defined_scenarios": 336,
+      "mean_defined_map_ap_difference": -0.004020364590506427,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "substantial_growth",
+      "scenarios": 264,
+      "original_maps": 88,
+      "ap_defined_scenarios": 264,
+      "mean_defined_map_ap_difference": -0.002389465854239302,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "high_oracle_opportunity",
+      "scenarios": 257,
+      "original_maps": 133,
+      "ap_defined_scenarios": 257,
+      "mean_defined_map_ap_difference": -0.006348635905677357,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    },
+    {
+      "subgroup": "low_oracle_opportunity",
+      "scenarios": 268,
+      "original_maps": 142,
+      "ap_defined_scenarios": 268,
+      "mean_defined_map_ap_difference": 0.000185791468412987,
+      "policy": "Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+    }
+  ],
+  "policy": "Paired bootstrap clusters original maps with all3variants; global AP includes negative-only maps. Primary comparison fixed before test. Secondary/ablation intervals unadjusted for multiplicity. No incident IDs available."
+}

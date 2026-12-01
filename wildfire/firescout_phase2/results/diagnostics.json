@@ -1,0 +1,267 @@
+{
+  "verified_counts": {
+    "forecaster_train": 6000,
+    "acquisition_train": 3000,
+    "test": 599
+  },
+  "phase1_ap20": {
+    "linear": 0.286659688146179,
+    "learned": 0.2850628002745256,
+    "pooled": 0.2857466257151489,
+    "proximity": 0.2804691262105919,
+    "uncertainty": 0.2831467268317327,
+    "oracle_ap": 0.327394614188371
+  },
+  "untouched_maps": 199,
+  "labels": {
+    "balanced_loss_gain": {
+      "candidates": 370359,
+      "positive": 185454,
+      "negative": 178735,
+      "near_zero": 6170,
+      "quantiles": [
+        -0.3613877296447754,
+        -0.03185341358184814,
+        -0.001043081283569336,
+        1.112464815378189e-06,
+        0.0012205541133880615,
+        0.10113644838333047,
+        2.192657232284546
+      ],
+      "within_state_std_quantiles": [
+        8.915344733395615e-05,
+        0.004919035593047738,
+        0.04692165367305283
+      ],
+      "top1percent_positive_gain_mass_fraction": 0.42562973499298096
+    },
+    "ap_gain": {
+      "candidates": 327275,
+      "positive": 133731,
+      "negative": 113458,
+      "near_zero": 80086,
+      "quantiles": [
+        -0.8258974552154541,
+        -0.0402058158069849,
+        -0.00031554268207401037,
+        0.0,
+        0.0006657900812570006,
+        0.061199592202901866,
+        0.9722222089767456
+      ],
+      "within_state_std_quantiles": [
+        0.00011738952598534527,
+        0.005474841687828302,
+        0.033926081284880644
+      ],
+      "top1percent_positive_gain_mass_fraction": 0.29857704043388367
+    }
+  },
+  "validation_predictions": {
+    "linear": {
+      "mean_candidate_spearman": 0.06307082591904459,
+      "defined_states": 511,
+      "within_state_prediction_std_quantiles": [
+        0.01642391290515661,
+        0.05723672918975353,
+        0.10552252233028413
+      ],
+      "mean_selected_ap_delta": 0.005348924547433853
+    },
+    "spatial": {
+      "mean_candidate_spearman": 0.04403823450480621,
+      "defined_states": 511,
+      "within_state_prediction_std_quantiles": [
+        0.005777672957628965,
+        0.01982191763818264,
+        0.13258535712957384
+      ],
+      "mean_selected_ap_delta": 0.008387564681470394
+    },
+    "mlp": {
+      "mean_candidate_spearman": 0.05278259202814621,
+      "defined_states": 511,
+      "within_state_prediction_std_quantiles": [
+        0.013006906397640705,
+        0.028653458692133427,
+        0.10552878528833393
+      ],
+      "mean_selected_ap_delta": 0.007807404734194279
+    }
+  },
+  "linear_standardized_coefficients": [
+    {
+      "feature": "distance_min",
+      "coefficient": 0.30324095487594604
+    },
+    {
+      "feature": "distance",
+      "coefficient": -0.2919164299964905
+    },
+    {
+      "feature": "entropy_std",
+      "coefficient": 0.11494339257478714
+    },
+    {
+      "feature": "risk_std",
+      "coefficient": -0.07995545119047165
+    },
+    {
+      "feature": "recoverable_fraction",
+      "coefficient": 0.030195677652955055
+    },
+    {
+      "feature": "entropy",
+      "coefficient": 0.03007686883211136
+    },
+    {
+      "feature": "wind_sin",
+      "coefficient": 0.015297050587832928
+    },
+    {
+      "feature": "th_mean",
+      "coefficient": 0.013679933734238148
+    },
+    {
+      "feature": "global_fire",
+      "coefficient": -0.013225134462118149
+    },
+    {
+      "feature": "risk",
+      "coefficient": 0.01284343097358942
+    },
+    {
+      "feature": "tmmx_mean",
+      "coefficient": -0.012652723118662834
+    },
+    {
+      "feature": "valid_fraction",
+      "coefficient": 0.011362409219145775
+    },
+    {
+      "feature": "erc_mean",
+      "coefficient": 0.010729250498116016
+    },
+    {
+      "feature": "NDVI_std",
+      "coefficient": 0.010382258333265781
+    },
+    {
+      "feature": "sph_mean",
+      "coefficient": 0.009355675429105759
+    },
+    {
+      "feature": "global_missing",
+      "coefficient": -0.009049502201378345
+    },
+    {
+      "feature": "elevation_mean",
+      "coefficient": 0.008483442477881908
+    },
+    {
+      "feature": "pdsi_mean",
+      "coefficient": 0.006524350494146347
+    },
+    {
+      "feature": "tmmx_std",
+      "coefficient": 0.0063340323977172375
+    },
+    {
+      "feature": "observed_fire",
+      "coefficient": -0.0056647006422281265
+    },
+    {
+      "feature": "NDVI_mean",
+      "coefficient": 0.005528737790882587
+    },
+    {
+      "feature": "elevation_std",
+      "coefficient": 0.0052851964719593525
+    },
+    {
+      "feature": "vs_mean",
+      "coefficient": -0.005158465355634689
+    },
+    {
+      "feature": "cy",
+      "coefficient": 0.004588093608617783
+    },
+    {
+      "feature": "wind_alignment",
+      "coefficient": 0.004447632934898138
+    },
+    {
+      "feature": "risk_max",
+      "coefficient": -0.0035095333587378263
+    },
+    {
+      "feature": "tmmn_std",
+      "coefficient": 0.003258298384025693
+    },
+    {
+      "feature": "sph_std",
+      "coefficient": -0.0027450313791632652
+    },
+    {
+      "feature": "tmmn_mean",
+      "coefficient": -0.0025074095465242863
+    },
+    {
+      "feature": "pr_std",
+      "coefficient": -0.0024956988636404276
+    },
+    {
+      "feature": "population_std",
+      "coefficient": 0.002148745581507683
+    },
+    {
+      "feature": "population_mean",
+      "coefficient": -0.0020423238165676594
+    },
+    {
+      "feature": "pdsi_std",
+      "coefficient": 0.0017499597743153572
+    },
+    {
+      "feature": "th_std",
+      "coefficient": -0.0012454759562388062
+    },
+    {
+      "feature": "vs_std",
+      "coefficient": 0.0012448282213881612
+    },
+    {
+      "feature": "pr_mean",
+      "coefficient": 0.001113556674681604
+    },
+    {
+      "feature": "cx",
+      "coefficient": -0.00035715484409593046
+    },
+    {
+      "feature": "wind_cos",
+      "coefficient": -0.00031053449492901564
+    },
+    {
+      "feature": "erc_std",
+      "coefficient": 0.00015018493286333978
+    }
+  ],
+  "training_curve": {
+    "epochs": 14,
+    "best_epoch": 9,
+    "best_validation_selected_ap_delta": 0.008387564681470394,
+    "last_validation_selected_ap_delta": 0.004153155721724033,
+    "first_loss": 0.26392376903030607,
+    "last_loss": 0.2575732436908616
+  },
+  "oracle_opportunity": {
+    "linear_ap": 0.286659688146179,
+    "oracle_ap": 0.327394614188371,
+    "oracle_minus_linear": 0.04073492604219203,
+    "linear_gain_over_initial": 0.04242024616739917,
+    "fraction_oracle_gain_realized": 0.5101335856833975,
+    "warning": "Single-region retrospective ranking, not joint optimum; comparison uses previously inspected Phase1 test as diagnostic only."
+  },
+  "seconds": 44.70795140002156
+}

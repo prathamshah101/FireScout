@@ -1,0 +1,6 @@
+{
+  "batch32_forward_backward_seconds": 0.5353605999844149,
+  "estimated_epoch_seconds": 25.1619481992675,
+  "max_epochs": 24,
+  "parameters": 49705
+}

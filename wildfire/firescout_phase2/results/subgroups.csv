@@ -1,0 +1,13 @@
+subgroup,scenarios,original_maps,ap_defined_scenarios,mean_defined_map_ap_difference,policy
+low_missingness,199,199,175,5.9707332376732124e-05,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+high_missingness,199,199,175,-0.003227310872420817,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+small_fire,417,139,345,-0.002908308092709924,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+large_fire,180,60,180,-0.0032135612346637556,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+cloud,199,199,175,-0.003219272591396855,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+scattered_obstruction,199,199,175,-0.0024375995025587485,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+regional_obstruction,199,199,175,-0.003382026844469539,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+no_visible_fire,209,152,170,-0.00479458520120536,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+multiple_fire_components,345,115,336,-0.004020364590506427,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+substantial_growth,264,88,264,-0.002389465854239302,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+high_oracle_opportunity,257,133,257,-0.006348635905677357,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."
+low_oracle_opportunity,268,142,268,0.000185791468412987,"Predefined subgroup definitions; exploratory macro AP, no subgroup superiority claim or multiple-testing correction."

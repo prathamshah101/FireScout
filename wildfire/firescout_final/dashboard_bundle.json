@@ -1,0 +1,7 @@
+{
+  "ready": true,
+  "model": "final spatial",
+  "test_results_pending": false,
+  "forecaster": "checkpoints/forecaster_best.pt",
+  "acquisition": "checkpoints/spatial_best.pt"
+}

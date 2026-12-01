@@ -1,0 +1,77 @@
+{
+  "comparisons": [
+    {
+      "method": "proximity",
+      "comparator": "random",
+      "original_maps": 152,
+      "scenarios": 209,
+      "pooled_recovery_difference_ci_pp": [
+        31.20028492915401,
+        50.56455065729748
+      ],
+      "discovery_probability_difference_ci_pp": [
+        17.78452323134207,
+        34.41151056112652
+      ],
+      "mean_recovered_count_difference_ci": [
+        5.526571205007824,
+        10.874807692307689
+      ]
+    },
+    {
+      "method": "uncertainty",
+      "comparator": "random",
+      "original_maps": 152,
+      "scenarios": 209,
+      "pooled_recovery_difference_ci_pp": [
+        31.52672166055112,
+        50.721022007207985
+      ],
+      "discovery_probability_difference_ci_pp": [
+        18.05199864498645,
+        34.789178713597316
+      ],
+      "mean_recovered_count_difference_ci": [
+        5.557825757575758,
+        10.958874999999999
+      ]
+    },
+    {
+      "method": "linear",
+      "comparator": "random",
+      "original_maps": 152,
+      "scenarios": 209,
+      "pooled_recovery_difference_ci_pp": [
+        32.260231582136925,
+        48.19592111726892
+      ],
+      "discovery_probability_difference_ci_pp": [
+        17.27467963929758,
+        33.009875786645296
+      ],
+      "mean_recovered_count_difference_ci": [
+        5.5455174686882005,
+        10.891390007103954
+      ]
+    },
+    {
+      "method": "spatial",
+      "comparator": "random",
+      "original_maps": 152,
+      "scenarios": 209,
+      "pooled_recovery_difference_ci_pp": [
+        34.44443224669085,
+        51.50226010322536
+      ],
+      "discovery_probability_difference_ci_pp": [
+        18.181818181818183,
+        35.6229546517064
+      ],
+      "mean_recovered_count_difference_ci": [
+        5.951588215931534,
+        11.358437591454493
+      ]
+    }
+  ],
+  "policy": "Exploratory paired original-map bootstrap,500replicates; zero-visible group only; no multiplicity adjustment."
+}

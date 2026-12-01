@@ -1,0 +1,16 @@
+[
+  {
+    "label": "Most favorable",
+    "index": 1223,
+    "scenario": 2,
+    "ap_difference": 0.104504650743541,
+    "arrays": "results\\case_1_1223.npz"
+  },
+  {
+    "label": "Least favorable",
+    "index": 696,
+    "scenario": 0,
+    "ap_difference": -0.16667169302007773,
+    "arrays": "results\\case_2_696.npz"
+  }
+]

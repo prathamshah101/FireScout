@@ -1,0 +1,22 @@
+{
+  "far": {
+    "candidates": 19616,
+    "mean_utility": 0.0023303558685654276,
+    "mean_ap_change": 0.000908019637252986
+  },
+  "intermediate": {
+    "candidates": 20537,
+    "mean_utility": 0.003311638101038865,
+    "mean_ap_change": 0.0018255435866594498
+  },
+  "near": {
+    "candidates": 6150,
+    "mean_utility": 0.012406224136124105,
+    "mean_ap_change": 0.004777549003206773
+  },
+  "no_visible_fire": {
+    "candidates": 27704,
+    "mean_utility": 0.006566656852001401,
+    "mean_ap_change": 0.005063236762898299
+  }
+}

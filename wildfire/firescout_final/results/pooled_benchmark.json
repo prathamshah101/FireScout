@@ -1,0 +1,7 @@
+{
+  "batch": 64,
+  "seconds": 0.1264810000138823,
+  "estimated_epoch_seconds": 17.833821001957403,
+  "max_epochs": 30,
+  "parameters": 4673
+}

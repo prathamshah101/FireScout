@@ -1,0 +1,7 @@
+{
+  "batch32_forward_backward_seconds": 0.646037799975602,
+  "estimated_epoch_seconds": 121.45510639541317,
+  "max_epochs": 16,
+  "parameters": 77745,
+  "warm_start": "preserved pilot own weights; expanded channels and zero-initialized residual context; normalization affine-adjusted approximately"
+}

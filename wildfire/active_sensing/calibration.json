@@ -1,0 +1,9 @@
+{
+  "scale": 0.7198320627212524,
+  "bias": -2.1364598274230957,
+  "threshold": 0.15000000000000002,
+  "fit_only": "forecast validation768maps",
+  "validation_brier_before": 0.021015381440520287,
+  "validation_brier_after": 0.011658864095807076,
+  "method": "positive affine logit calibration; no claim of guaranteed calibration"
+}

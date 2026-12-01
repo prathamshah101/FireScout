@@ -1,0 +1,7 @@
+{
+  "status": "Final models/evaluation complete",
+  "invocation_seconds": 9164.074092900002,
+  "sampled_process_tree_rss_peak_mib": 2311.3984375,
+  "gpu_available": false,
+  "shared_pages_may_double_count": true
+}

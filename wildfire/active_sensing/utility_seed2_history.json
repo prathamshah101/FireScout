@@ -1,0 +1,58 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.24773409004722322,
+    "mean_selected_true_utility": 0.054130380648227096,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.11139899965686102,
+    "fraction_selected_positive": 0.6388888888888888
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.24357031658291817,
+    "mean_selected_true_utility": 0.05441662533525636,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.11111275496983176,
+    "fraction_selected_positive": 0.6944444444444444
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.2416674822036709,
+    "mean_selected_true_utility": 0.05197976637929161,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.11354961392579652,
+    "fraction_selected_positive": 0.6770833333333334
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.2410190158656665,
+    "mean_selected_true_utility": 0.04610487502294644,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.11942450528214169,
+    "fraction_selected_positive": 0.6875
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.23957522240068232,
+    "mean_selected_true_utility": 0.04377065331532827,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.12175872698975986,
+    "fraction_selected_positive": 0.6666666666666666
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.23769720138183661,
+    "mean_selected_true_utility": 0.05130529057836005,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.11422408972672808,
+    "fraction_selected_positive": 0.6840277777777778
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.236742001292961,
+    "mean_selected_true_utility": 0.046244652970926836,
+    "oracle_mean": 0.16552938030508813,
+    "mean_regret": 0.11928472733416129,
+    "fraction_selected_positive": 0.6701388888888888
+  }
+]

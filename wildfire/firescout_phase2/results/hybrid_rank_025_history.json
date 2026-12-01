@@ -1,0 +1,64 @@
+[
+  {
+    "epoch": 0,
+    "train_loss": null,
+    "elapsed_seconds": 0,
+    "validation_selected_ap_delta": 0.004740547292154345,
+    "validation_mse": 0.51421153498218,
+    "prediction_within_state_std": 0.06639121768220017
+  },
+  {
+    "epoch": 1,
+    "train_loss": 0.6881449161269141,
+    "train_huber": 0.1116849484057529,
+    "elapsed_seconds": 23.88737010001205,
+    "validation_selected_ap_delta": 0.003894586850149824,
+    "validation_mse": 0.5160727092003986,
+    "prediction_within_state_std": 0.0779062529016907
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.6863508192782707,
+    "train_huber": 0.1130292452739697,
+    "elapsed_seconds": 45.80969030002598,
+    "validation_selected_ap_delta": 0.005349870402130574,
+    "validation_mse": 0.52023403104237,
+    "prediction_within_state_std": 0.09989000143172841
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.6859094327223216,
+    "train_huber": 0.11506886464537036,
+    "elapsed_seconds": 68.0008424000116,
+    "validation_selected_ap_delta": 0.005157471229709131,
+    "validation_mse": 0.5184648370201128,
+    "prediction_within_state_std": 0.10448130097550651
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.6862475658562166,
+    "train_huber": 0.11753405713813102,
+    "elapsed_seconds": 95.64206530002411,
+    "validation_selected_ap_delta": 0.0033337764191778935,
+    "validation_mse": 0.51962849949786,
+    "prediction_within_state_std": 0.09552725523710251
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.6895721007323434,
+    "train_huber": 0.11719624340659708,
+    "elapsed_seconds": 120.30604690004839,
+    "validation_selected_ap_delta": 0.005107642973140408,
+    "validation_mse": 0.545055433525627,
+    "prediction_within_state_std": 0.1346170223938922
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.6851959640675402,
+    "train_huber": 0.12106731554480098,
+    "elapsed_seconds": 142.3037659000256,
+    "validation_selected_ap_delta": 0.004997724766175321,
+    "validation_mse": 0.5292550250747258,
+    "prediction_within_state_std": 0.14738679043482988
+  }
+]

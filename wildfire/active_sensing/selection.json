@@ -1,0 +1,25 @@
+{
+  "primary_budget": 0.05,
+  "strongest_heuristic": "uncertainty",
+  "combined_weight": 1.0,
+  "include_sequential": false,
+  "primary_comparison": "Global pixel AP: learned vs validation-selected strongest conventional heuristic at validation-selected budget; paired bootstrap clusters original maps, retaining all obstruction variants. Secondary macro-AP CI also reported.",
+  "selection_candidates": [
+    {
+      "advantage": -0.001187108301368367,
+      "budget": 0.05,
+      "strongest": "uncertainty"
+    },
+    {
+      "advantage": -0.003797149083195561,
+      "budget": 0.1,
+      "strongest": "uncertainty"
+    },
+    {
+      "advantage": -0.005493959102603446,
+      "budget": 0.2,
+      "strongest": "risk"
+    }
+  ],
+  "note": "Frozen before any test predictions. Primary budget selected for validation advantage, not tuned on test. Combined weight uses validation only."
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.7.2",
+    "zarr": "2.18.3",
+    "matplotlib": "3.9.4",
+    "pandas": "2.3.3",
+    "altair": "5.5.0",
+    "streamlit": "1.41.1",
+    "psutil": "6.1.1"
+  },
+  "torch_threads": 4,
+  "cuda": false
+}

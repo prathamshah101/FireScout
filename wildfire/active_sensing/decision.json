@@ -1,0 +1,10 @@
+{
+  "verdict": "INCONCLUSIVE",
+  "primary_ap_advantage": 0.0024677751490626565,
+  "relative_advantage": 0.013316076678744676,
+  "paired_95ci": [
+    -0.0014482404447981676,
+    0.006733081980466626
+  ],
+  "new_fire_recall_difference": 0.006189138969221963
+}

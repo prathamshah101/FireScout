@@ -1,0 +1,8 @@
+{
+  "invocation_seconds": 2667.4883165000065,
+  "elapsed_since_budget_start_seconds": 3126.085657119751,
+  "sampled_process_tree_rss_peak_mib": 1209.59765625,
+  "memory_scope": "parent+children and external forecaster sampled from pipeline launch; shared pages may double count; not guaranteed whole-run peak",
+  "status": "core stages completed",
+  "gpu_available": false
+}
