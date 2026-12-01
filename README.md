@@ -1,4 +1,8 @@
 # FireScout
+
+**[Public research website](https://prathamshah101.github.io/FireScout/)** · [17-slide presentation](https://prathamshah101.github.io/FireScout/presentation.html) · [Interactive saved-results Demo Lab](https://prathamshah101.github.io/FireScout/demo.html)
+
+The static site runs without Python and presents saved results, not live inference. [Speaking guide](PRESENTATION_GUIDE.md).
 Learned observation acquisition for next-day wildfire forecasting under incomplete historical satellite observations. A frozen mask-aware U-Net forecasts fire; a spatial utility CNN ranks missing regions under the same observation budget as conventional strategies.
 
 ## Findings
