@@ -10,14 +10,24 @@
 /* Screen-fit safeguard: never hide the bottom of a presentation slide. */
 @media screen {
  .slide{aspect-ratio:auto;overflow:visible;min-height:0}
- body.presenting .slide{height:calc(100dvh - 100px);overflow:auto;overscroll-behavior:contain;padding:clamp(16px,2vh,26px)}
- body.presenting .slide h1{font-size:clamp(26px,3.4vh,40px);margin:.25rem 0 .65rem}
- body.presenting .slide p,body.presenting .slide li{font-size:clamp(16px,1.85vh,21px);line-height:1.4;margin:.4rem 0}
+ body.presenting main{height:100dvh;display:flex;flex-direction:column}
+ body.presenting .presentation-toolbar,body.presenting progress{flex:none}
+ body.presenting .deck{flex:1;min-height:0;padding:12px 0 16px}
+ body.presenting .slide{height:100%;margin:0;overflow:auto;overscroll-behavior:contain;padding:clamp(20px,2.8vh,32px)}
+ body.presenting .slide.active{display:flex;flex-direction:column;gap:.3rem}
+ body.presenting .slide h1{flex:none;font-size:clamp(28px,4vh,46px);margin:.25rem 0 .65rem}
+ body.presenting .slide p,body.presenting .slide li{font-size:clamp(18px,2.15vh,25px);line-height:1.4;margin:.4rem 0}
  body.presenting .slide .eyebrow{font-size:13px}
- body.presenting .slide figure{margin:.4rem 0}
- body.presenting .slide figure img{max-height:clamp(140px,28vh,280px);width:100%;object-fit:contain}
+ body.presenting .slide>figure,body.presenting .slide>.split{flex:1;min-height:100px;margin:.4rem 0}
+ body.presenting .slide figure{display:flex;flex-direction:column;min-height:0;margin:0}
+ body.presenting .slide figure>a.enlarge{display:block;position:relative;flex:1;min-height:80px}
+ body.presenting .slide figure img{position:absolute;inset:0;height:100%;max-height:none;width:100%;object-fit:contain}
+ body.presenting #slide-9 figure img,body.presenting #slide-10 figure img,body.presenting #slide-11 figure img{max-height:none}
+ body.presenting .slide figcaption{flex:none}
+ body.presenting .slide>p,body.presenting .slide>ul,body.presenting .slide>ol{flex:none}
+ body.presenting .slide:not(:has(figure)){justify-content:center}
  body.presenting .slide figcaption{font-size:13px;line-height:1.3}
  body.presenting .slide .callout{padding:.65rem}
  body.presenting .slide .actions{margin:1rem 0}
- @media(max-width:800px){body.presenting .slide{height:auto;overflow:visible}}
+ @media(max-width:800px){body.presenting main{height:auto;display:block}body.presenting .slide{height:auto;overflow:visible}body.presenting .slide.active{display:block}body.presenting .slide figure>a.enlarge{min-height:0}body.presenting .slide figure img{position:static;height:auto;max-height:45vh}}
 }
