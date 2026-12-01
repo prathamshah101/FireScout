@@ -1,0 +1,37 @@
+{
+  "local_publication_passed": true,
+  "presets": [
+    {
+      "preset": "A",
+      "initial_ap": 0.565267207769975,
+      "spatial_ap": 0.9436868686868689
+    },
+    {
+      "preset": "B",
+      "initial_ap": 0.4997739884075248,
+      "spatial_ap": 0.5207563200561601
+    },
+    {
+      "preset": "C",
+      "initial_ap": 0.25169447510336246,
+      "spatial_ap": 0.4356022622607111
+    },
+    {
+      "preset": "D",
+      "initial_ap": 0.9166666666666665,
+      "spatial_ap": 0.3333333333333333
+    },
+    {
+      "preset": "E",
+      "initial_ap": 0.2874072342434209,
+      "spatial_ap": 0.2985754943483908
+    }
+  ],
+  "remaining_strategies_passed": true,
+  "pilot_passed": true,
+  "checkpoint_copies_byte_identical": 16,
+  "public_repo_verified": false,
+  "public_dashboard_verified": false,
+  "authentication_blocker": "GitHub CLI stored credential invalid; user login required",
+  "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]"
+}

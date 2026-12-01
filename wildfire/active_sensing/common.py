@@ -27,6 +27,7 @@ class SampleArray:
     def __init__(self, values, ids):
         self.values=values; self.lookup={int(v):i for i,v in enumerate(ids)}
     def __getitem__(self, index):
+        if isinstance(index,tuple):return self[index[0]][index[1:]]
         if np.isscalar(index):return self.values[self.lookup[int(index)]]
         return self.values[[self.lookup[int(v)] for v in index]]
 
