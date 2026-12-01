@@ -1,0 +1,215 @@
+{
+  "complete": true,
+  "seconds": 8.358236600004602,
+  "model": "Original spatial CNN; no weights changed",
+  "cases": [
+    {
+      "index": 538,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 792,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 1121,
+      "scenario": 1,
+      "stratum": [
+        "All visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 841,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 1408,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 1121,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 841,
+      "scenario": 0,
+      "stratum": [
+        "Partially visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 1408,
+      "scenario": 0,
+      "stratum": [
+        "Partially visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 1121,
+      "scenario": 0,
+      "stratum": [
+        "Partially visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 203,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 1775,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 78,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 538,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 421,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 78,
+      "scenario": 1,
+      "stratum": [
+        "None visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 841,
+      "scenario": 1,
+      "stratum": [
+        "Partially visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 1408,
+      "scenario": 1,
+      "stratum": [
+        "Partially visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 1223,
+      "scenario": 0,
+      "stratum": [
+        "Partially visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 245,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 1698,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 568,
+      "scenario": 0,
+      "stratum": [
+        "All visible",
+        "Small\u226420"
+      ]
+    },
+    {
+      "index": 76,
+      "scenario": 1,
+      "stratum": [
+        "None visible",
+        "Large>100"
+      ]
+    },
+    {
+      "index": 792,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Medium"
+      ]
+    },
+    {
+      "index": 78,
+      "scenario": 2,
+      "stratum": [
+        "None visible",
+        "Small\u226420"
+      ]
+    }
+  ],
+  "groups": [
+    "baseline",
+    "wind",
+    "vegetation",
+    "terrain",
+    "other_environment",
+    "visible_fire_and_distance",
+    "forecast_and_entropy"
+  ],
+  "neutral_forecast_probability": 0.013224277645349503,
+  "neutral_forecast_entropy": 0.10148020631200355,
+  "policy": "Direct acquisition-input sensitivity. Original forecaster inputs, observations, acquisition eligibility, recovery budget and future labels unchanged. Fire evidence zeroed with distance reset to no-visible-fire value; validity retained. Forecast may still contain indirect fire evidence. Normalized environmental channels0mean training mean; circular wind components0mean unavailable direction. These are neutral-channel interventions, not physically validated weather scenarios or causal training importance.",
+  "skipped": [
+    "Independent entropy removal: entropy is deterministic from probability; perturb jointly to avoid contradictory probability/entropy channels.",
+    "No claim about internal feature reliance or causality from these distribution-shift interventions."
+  ]
+}

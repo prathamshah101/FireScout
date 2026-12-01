@@ -1,0 +1,7 @@
+{
+  "seconds": 70.33304140000837,
+  "maps": 199,
+  "scenarios": 597,
+  "max_float32_per_scenario_ap_difference_from_saved": 1.1102230246251565e-16,
+  "policy": "Same weights, normalization, masks, priorities, budget and labels. Different inference batching may change floating-point ties; original saved macro metrics retained; new float16 pooled subgroup metrics are explicitly reconstructed. No old labels or other budgets regenerated."
+}

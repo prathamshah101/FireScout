@@ -1,0 +1,32 @@
+{
+  "phase2_complete": {
+    "status": "complete",
+    "invocation_seconds": 3998.834070699988,
+    "process_tree_rss_peak_mib": 2216.48046875,
+    "shared_pages_may_double_count": true
+  },
+  "previous_verification": {
+    "passed": true,
+    "preserved_files": 8458,
+    "untouched_test_maps": 199,
+    "exact_matched_costs": true,
+    "selection_precedes_test": true,
+    "zero_initialization_matches_linear": true,
+    "forecaster_sha256": "936a4be27d1a92b34aa3dbb13dd170c13457cdd47d5f825b7a3ed8904d7c72a4"
+  },
+  "verified_global_ap": {
+    "none": 0.2261774188988533,
+    "random": 0.2423632939394316,
+    "proximity": 0.2566397158931398,
+    "linear": 0.2630715372709061,
+    "uncertainty": 0.2637336084071986,
+    "spatial": 0.2643985914940593,
+    "hybrid_rank": 0.2606387113397626,
+    "full": 0.2870723488753374,
+    "oracle": 0.3043718495385742
+  },
+  "original_maps": 199,
+  "scenarios": 597,
+  "unfinished_previous_work": "Computational and report stages were complete; no training/evaluation restart required. Final user-facing review was interrupted.",
+  "new_inference_justification": "Existing per-map score histograms combine3visibility variants. They cannot recover global AP inside scenario-specific visibility/size intersections. Reconstruct only5principal methods at20%, cache predictions; reuse all other budgets and supplementary metrics."
+}

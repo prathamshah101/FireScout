@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8503",
+  "tool": "Native CUA after browser-client transport unavailable",
+  "example": "A",
+  "map_index": 1160,
+  "seed": 103337177,
+  "hidden_geography": 0.5,
+  "recovery_budget": 0.2,
+  "original_fire": 35,
+  "visible_fire": 26,
+  "hidden_fire": 9,
+  "initial_ap_display": 0.5653,
+  "updated_ap_display": {
+    "random": 0.5838,
+    "uncertainty": 0.9329,
+    "linear": 0.9329,
+    "spatial": 0.9437
+  },
+  "surveyed_pixels_each": 410,
+  "recovered_fire_each": {
+    "random": 0,
+    "uncertainty": 9,
+    "linear": 9,
+    "spatial": 9
+  },
+  "research_graph_rendered": true,
+  "legend_clipping_corrected": true,
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "narrow_viewport": [
+    390,
+    844
+  ],
+  "temporary_viewport_reset": true,
+  "screenshots": [
+    "figures/dashboard_A.jpg",
+    "figures/dashboard_results.jpg",
+    "figures/dashboard_mobile.jpg"
+  ],
+  "server_file_watching": false
+}

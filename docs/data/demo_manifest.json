@@ -1,0 +1,302 @@
+[
+  {
+    "example": "A",
+    "available": true,
+    "title": "Strong positive selected case",
+    "case_id": "1160_1",
+    "index": 1160,
+    "scenario": 1,
+    "split": "test",
+    "model_bundle": "Final spatial model",
+    "pattern": "cloud",
+    "seed": 103337177,
+    "hidden_fraction": 0.5,
+    "recovery_budget": 0.2,
+    "geographical_missingness": 0.5,
+    "original_fire_count": 35,
+    "visible_fire_count": 26,
+    "hidden_fire_count": 9,
+    "initial_fire_visibility": 0.7428571428571429,
+    "initial_ap": 0.565267207769975,
+    "strategies": [
+      "random",
+      "proximity",
+      "uncertainty",
+      "linear",
+      "spatial"
+    ],
+    "selection_note": "Post-evaluation presentation selection; not an unbiased sample or new test.",
+    "outputs": {
+      "random": {
+        "updated_ap": 0.5838101437854752,
+        "ap_gain": 0.0185429360155002,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 410
+      },
+      "proximity": {
+        "updated_ap": 0.5794811138201943,
+        "ap_gain": 0.0142139060502193,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 410
+      },
+      "uncertainty": {
+        "updated_ap": 0.9328843995510664,
+        "ap_gain": 0.3676171917810913,
+        "recovered_fire_count": 9,
+        "surveyed_pixels": 410
+      },
+      "linear": {
+        "updated_ap": 0.9328843995510664,
+        "ap_gain": 0.3676171917810913,
+        "recovered_fire_count": 9,
+        "surveyed_pixels": 410
+      },
+      "spatial": {
+        "updated_ap": 0.9436868686868688,
+        "ap_gain": 0.3784196609168939,
+        "recovered_fire_count": 9,
+        "surveyed_pixels": 410
+      }
+    }
+  },
+  {
+    "example": "B",
+    "available": true,
+    "title": "Typical medium/partial-visibility case",
+    "case_id": "1094_2",
+    "index": 1094,
+    "scenario": 2,
+    "split": "test",
+    "model_bundle": "Final spatial model",
+    "pattern": "multiple",
+    "seed": 103330528,
+    "hidden_fraction": 0.75,
+    "recovery_budget": 0.2,
+    "geographical_missingness": 0.75,
+    "original_fire_count": 33,
+    "visible_fire_count": 10,
+    "hidden_fire_count": 23,
+    "initial_fire_visibility": 0.303030303030303,
+    "initial_ap": 0.4997739884075248,
+    "strategies": [
+      "random",
+      "proximity",
+      "uncertainty",
+      "linear",
+      "spatial"
+    ],
+    "selection_note": "Post-evaluation presentation selection; not an unbiased sample or new test.",
+    "outputs": {
+      "random": {
+        "updated_ap": 0.5144239376058926,
+        "ap_gain": 0.0146499491983677,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 614
+      },
+      "proximity": {
+        "updated_ap": 0.504407217893939,
+        "ap_gain": 0.0046332294864142,
+        "recovered_fire_count": 23,
+        "surveyed_pixels": 614
+      },
+      "uncertainty": {
+        "updated_ap": 0.5276387906260323,
+        "ap_gain": 0.0278648022185074,
+        "recovered_fire_count": 1,
+        "surveyed_pixels": 614
+      },
+      "linear": {
+        "updated_ap": 0.5110482121097762,
+        "ap_gain": 0.0112742237022514,
+        "recovered_fire_count": 23,
+        "surveyed_pixels": 614
+      },
+      "spatial": {
+        "updated_ap": 0.5207563200561602,
+        "ap_gain": 0.0209823316486354,
+        "recovered_fire_count": 1,
+        "surveyed_pixels": 614
+      }
+    }
+  },
+  {
+    "example": "C",
+    "available": true,
+    "title": "Completely hidden fire",
+    "case_id": "0696_2",
+    "index": 696,
+    "scenario": 2,
+    "split": "test",
+    "model_bundle": "Final spatial model",
+    "pattern": "regional",
+    "seed": 103290330,
+    "hidden_fraction": 0.75,
+    "recovery_budget": 0.2,
+    "geographical_missingness": 0.75,
+    "original_fire_count": 318,
+    "visible_fire_count": 0,
+    "hidden_fire_count": 318,
+    "initial_fire_visibility": 0.0,
+    "initial_ap": 0.2516944751033624,
+    "strategies": [
+      "random",
+      "proximity",
+      "uncertainty",
+      "linear",
+      "spatial"
+    ],
+    "selection_note": "Post-evaluation presentation selection; not an unbiased sample or new test.",
+    "outputs": {
+      "random": {
+        "updated_ap": 0.4646430416100618,
+        "ap_gain": 0.2129485665066994,
+        "recovered_fire_count": 37,
+        "surveyed_pixels": 614
+      },
+      "proximity": {
+        "updated_ap": 0.4394791481979942,
+        "ap_gain": 0.1877846730946317,
+        "recovered_fire_count": 37,
+        "surveyed_pixels": 614
+      },
+      "uncertainty": {
+        "updated_ap": 0.4394791481979942,
+        "ap_gain": 0.1877846730946317,
+        "recovered_fire_count": 37,
+        "surveyed_pixels": 614
+      },
+      "linear": {
+        "updated_ap": 0.3843161845233009,
+        "ap_gain": 0.1326217094199385,
+        "recovered_fire_count": 68,
+        "surveyed_pixels": 614
+      },
+      "spatial": {
+        "updated_ap": 0.4356022622607111,
+        "ap_gain": 0.1839077871573486,
+        "recovered_fire_count": 37,
+        "surveyed_pixels": 614
+      }
+    }
+  },
+  {
+    "example": "D",
+    "available": true,
+    "title": "Failure case",
+    "case_id": "0628_2",
+    "index": 628,
+    "scenario": 2,
+    "split": "test",
+    "model_bundle": "Final spatial model",
+    "pattern": "cloud",
+    "seed": 103283462,
+    "hidden_fraction": 0.75,
+    "recovery_budget": 0.2,
+    "geographical_missingness": 0.75,
+    "original_fire_count": 10,
+    "visible_fire_count": 0,
+    "hidden_fire_count": 10,
+    "initial_fire_visibility": 0.0,
+    "initial_ap": 0.9166666666666664,
+    "strategies": [
+      "random",
+      "proximity",
+      "uncertainty",
+      "linear",
+      "spatial"
+    ],
+    "selection_note": "Post-evaluation presentation selection; not an unbiased sample or new test.",
+    "outputs": {
+      "random": {
+        "updated_ap": 0.9166666666666666,
+        "ap_gain": 1.1102230246251563e-16,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 614
+      },
+      "proximity": {
+        "updated_ap": 0.3555555555555555,
+        "ap_gain": -0.5611111111111109,
+        "recovered_fire_count": 10,
+        "surveyed_pixels": 614
+      },
+      "uncertainty": {
+        "updated_ap": 0.3555555555555555,
+        "ap_gain": -0.5611111111111109,
+        "recovered_fire_count": 10,
+        "surveyed_pixels": 614
+      },
+      "linear": {
+        "updated_ap": 0.3888888888888889,
+        "ap_gain": -0.5277777777777777,
+        "recovered_fire_count": 10,
+        "surveyed_pixels": 614
+      },
+      "spatial": {
+        "updated_ap": 0.3333333333333333,
+        "ap_gain": -0.5833333333333333,
+        "recovered_fire_count": 10,
+        "surveyed_pixels": 614
+      }
+    }
+  },
+  {
+    "example": "E",
+    "available": true,
+    "title": "All recorded active fire visible",
+    "case_id": "1154_0",
+    "index": 1154,
+    "scenario": 0,
+    "split": "test",
+    "model_bundle": "Final spatial model",
+    "pattern": "regional",
+    "seed": 103336554,
+    "hidden_fraction": 0.25,
+    "recovery_budget": 0.2,
+    "geographical_missingness": 0.25,
+    "original_fire_count": 141,
+    "visible_fire_count": 141,
+    "hidden_fire_count": 0,
+    "initial_fire_visibility": 1.0,
+    "initial_ap": 0.2874072342434209,
+    "strategies": [
+      "random",
+      "proximity",
+      "uncertainty",
+      "linear",
+      "spatial"
+    ],
+    "selection_note": "Post-evaluation presentation selection; not an unbiased sample or new test.",
+    "outputs": {
+      "random": {
+        "updated_ap": 0.290124643654217,
+        "ap_gain": 0.002717409410796,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 205
+      },
+      "proximity": {
+        "updated_ap": 0.2959842476646638,
+        "ap_gain": 0.0085770134212428,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 205
+      },
+      "uncertainty": {
+        "updated_ap": 0.2959842476646638,
+        "ap_gain": 0.0085770134212428,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 205
+      },
+      "linear": {
+        "updated_ap": 0.2981139427586765,
+        "ap_gain": 0.0107067085152555,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 205
+      },
+      "spatial": {
+        "updated_ap": 0.2985754943483908,
+        "ap_gain": 0.0111682601049699,
+        "recovered_fire_count": 0,
+        "surveyed_pixels": 205
+      }
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "examples": [
+    {
+      "example": "A",
+      "index": 1160,
+      "seed": 103337177,
+      "surveyed_pixels": 410,
+      "ap_and_recovered_fire_counts_match": true
+    },
+    {
+      "example": "B",
+      "index": 1094,
+      "seed": 103330528,
+      "surveyed_pixels": 614,
+      "ap_and_recovered_fire_counts_match": true
+    },
+    {
+      "example": "C",
+      "index": 696,
+      "seed": 103290330,
+      "surveyed_pixels": 614,
+      "ap_and_recovered_fire_counts_match": true
+    },
+    {
+      "example": "D",
+      "index": 628,
+      "seed": 103283462,
+      "surveyed_pixels": 614,
+      "ap_and_recovered_fire_counts_match": true
+    },
+    {
+      "example": "E",
+      "index": 1154,
+      "seed": 103336554,
+      "surveyed_pixels": 205,
+      "ap_and_recovered_fire_counts_match": true
+    }
+  ],
+  "changing_strategy_keeps_mask": true,
+  "changing_budget_keeps_mask": true,
+  "regeneration_increments_seed": true,
+  "pilot_fallback_works": true
+}
