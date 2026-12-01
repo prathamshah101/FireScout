@@ -1,16 +1,13 @@
 # Publication status
 
-Prepared on 2026-12-01. Original research workspace preserved without changes.
+GitHub publication completed: https://github.com/prathamshah101/FireScout
+Unauthenticated GitHub API verification: HTTP 200, private=false, default branch main.
+All source, checkpoints, compact sample maps, results and deployment files pushed.
 
-Completed: curated 53 MB publication copy, public-data attribution, CPU dependency pins, Streamlit configuration, relative-path compact data adapter, README and deployment instructions, local Git commit, credential/personal-path scan. All five presets reproduce saved initial/updated AP within 1e-6 using actual model inference; additional acquisition strategies and pilot fallback pass. All 16 published checkpoint copies are byte-identical to original files. No training or research experiment was run.
+Streamlit deployment pending: https://share.streamlit.io/ currently displays sign-in and Terms of Service. User must complete sign-in and any authorization/terms personally.
+Deploy repository prathamshah101/FireScout, branch main, entry point wildfire/firescout_final/dashboard/app.py, Python 3.11, public sharing. No secrets or GPU required.
+No public live dashboard URL is claimed until deployment succeeds.
 
-Pending external steps: GitHub authentication, public repository creation/push, Streamlit account authorization and deployment, signed-out public accessibility verification. The existing GitHub CLI credential is invalid. No public repository or live dashboard URL has been claimed as verified.
+Local actual-inference verification of presets A-E and all acquisition strategies passed; see publication_verification.json. Preset A initial AP 0.5652672078, spatial AP 0.9436868687 (tolerance 1e-6).
 
-Resume from this directory:
-
-```powershell
-gh auth login --hostname github.com --git-protocol https --web
-./publish.ps1
-```
-
-Then follow DEPLOYMENT.md at https://share.streamlit.io/. Select branch main, app wildfire/firescout_final/dashboard/app.py, Python 3.11 and public sharing. No secrets or paid service are required.
+Future updates from this publication directory: git add .; git commit -m "Describe update"; git push origin main. Community Cloud follows main once deployed.
