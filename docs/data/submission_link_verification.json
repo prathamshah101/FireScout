@@ -20,5 +20,25 @@
   ],
   "local_assets_and_navigation": true,
   "presentation_slides": 17,
-  "no_model_execution": true
+  "no_model_execution": true,
+  "remote_statuses": {
+    "https://github.com/prathamshah101/FireScout/blob/main/DATA_ATTRIBUTION.md": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/PRESENTATION_GUIDE.md": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/active_sensing/DATA_PROVENANCE.md": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/active_sensing/common.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/active_sensing/data_samples.npz": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final/data/normalization.json": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final/final_core.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final/scripts/expand_data.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final/scripts/generate_labels.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final/scripts/prepare_final.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final/scripts/train_acquisition.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final_analysis/MODEL_INPUTS_AND_ARCHITECTURE.md": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final_analysis/results/demo_manifest.json": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final_analysis/results/scenario_catalog.json": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_final_analysis/scripts/analyze.py": 200,
+    "https://github.com/prathamshah101/FireScout/blob/main/wildfire/firescout_phase2/scripts/evaluate.py": 200,
+    "https://www.kaggle.com/datasets/fantineh/next-day-wildfire-spread": 200,
+    "https://doi.org/10.1109/TGRS.2022.3192974": 202
+  }
 }
