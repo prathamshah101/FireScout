@@ -1,3 +1,4 @@
+const requestedView=new URLSearchParams(location.search).get('view');if(['priority','recovery','forecast','errors'].includes(requestedView))document.getElementById('view').value=requestedView;
 const labels={random:'Random',proximity:'Proximity',uncertainty:'Uncertainty',linear:'Linear utility',spatial:'Spatial CNN'},colors={random:'#94A3B8',proximity:'#A78BCA',uncertainty:'#EAA044',linear:'#4383CB',spatial:'#0D9488'};
 const states=['#26364B','#FF794C','#8D9AAF','#8461B4','#5EEAD4','#F8D55D'];let cases,data,current;
 function color(v,kind){if(kind==='states')return states[v];if(kind==='errors')return ['#26364B','#41C58C','#EAA044','#EF5C9F','#8D9AAF'][v];if(kind==='prob'){if(v===null)return '#8D9AAF';const stops=[[0,0,4],[66,10,104],[147,38,103],[221,81,58],[252,165,10],[252,255,164]],z=Math.min(5,Math.max(0,v*5)),i=Math.min(4,Math.floor(z));return 'rgb('+stops[i].map((a,k)=>Math.round(a+(stops[i+1][k]-a)*(z-i))).join(',')+')'}return '#8D9AAF'}
